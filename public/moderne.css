@@ -1,0 +1,58 @@
+/* Présentation moderne KAR-PARK · 15/12/2026 · menu clair, logo DPA visible, cartes aérées */
+:root{--m-bg:#F4F6F8;--m-card:#FFFFFF;--m-line:#E6EAEE;--m-ink:#1E2A35;--m-muted:#5B6672;--m-radius:14px;--m-blue:#005CAA;--m-deep:#003E6F;--m-light:#E8F1F9}
+body{background:var(--m-bg)!important;color:var(--m-ink)}
+/* ---- Menu latéral clair ---- */
+body .sidebar{background:#FFFFFF!important;color:var(--m-ink)!important;border-right:1px solid var(--m-line)!important;box-shadow:none!important;width:248px}
+body .sidebar .brand.brand-dpa{background:transparent!important;padding:6px 10px 18px!important;margin:0 4px 14px!important;border-radius:0!important;border-bottom:1px solid var(--m-line)!important}
+body .sidebar .brand-dpa::after{left:10px;right:auto;width:64px;bottom:-1px;height:3px;border-radius:2px}
+body .sidebar .brand-dpa .dpa-logo{max-width:150px;margin:0 auto}
+body .sidebar .brand-dpa small{color:var(--m-muted)!important;font-weight:600;letter-spacing:1.2px;font-size:9px;margin-top:10px}
+body .sidebar .workspace,body .sidebar .nav-label{display:none!important}
+body .sidebar .nav-search{background:var(--m-bg)!important;border:1px solid var(--m-line)!important;color:var(--m-muted)!important;border-radius:10px!important;min-height:40px}
+body .sidebar .nav-section-label{color:#8A949E!important;font-size:10px;letter-spacing:1.2px;padding:18px 12px 6px}
+body .sidebar .nav-link{color:#3A4652!important;border-radius:10px!important;min-height:40px;font-size:13.5px;font-weight:500;box-shadow:none!important;border:0!important}
+body .sidebar .nav-link svg{color:#7A8794}
+body .sidebar .nav-link:hover{background:var(--m-bg)!important;color:var(--m-deep)!important}
+body .sidebar .nav-link.active,body .sidebar .nav-link[aria-current=page]{background:var(--m-light)!important;color:var(--m-blue)!important;font-weight:650;box-shadow:inset 3px 0 0 var(--dpa-g,#A3C313)!important}
+body .sidebar .nav-link.active svg{color:var(--m-blue)}
+body .sidebar .nav-count{background:var(--m-bg)!important;color:var(--m-muted)!important;border-radius:999px!important;padding:1px 8px;font-weight:600}
+body .sidebar .nav-count.nav-alert{background:#D64545!important;color:#fff!important}
+body .sidebar .nav-utility,body .sidebar .side-bottom{border-color:var(--m-line)!important}
+body .sidebar .side-bottom{color:var(--m-ink)!important;font-size:12px;font-weight:600;display:flex;align-items:center;gap:10px}
+body .sidebar .side-bottom small{color:var(--m-muted)!important;font-weight:400}
+body .sidebar .sig-bar{display:inline-flex;flex-direction:column;gap:3px}body .sidebar .sig-bar i{display:block;width:16px;height:3px;border-radius:2px;background:#005CAA}body .sidebar .sig-bar i:nth-child(2){background:#A3C313}body .sidebar .sig-bar i:nth-child(3){background:#009CBB}
+body .sidebar button:focus-visible,body .sidebar a:focus-visible{outline-color:var(--m-blue)!important}
+/* Logo DRON coloré à côté de BVM (masque sur le logo blanc fourni) */
+.nav-brand{display:inline-block;width:40px;height:12px;margin-left:auto;flex-shrink:0;background:#005A9C;-webkit-mask:url(/brand-logo.png) center/contain no-repeat;mask:url(/brand-logo.png) center/contain no-repeat}
+.nav-link.active .nav-brand{background:var(--m-blue)}
+/* ---- Barre du haut ---- */
+.topbar{background-color:rgba(255,255,255,.92)!important;backdrop-filter:saturate(1.4) blur(8px);border-bottom:0!important;position:sticky;top:0;z-index:30}
+.top-search{border-radius:999px!important;background:var(--m-bg)!important;border:1px solid var(--m-line)!important}
+/* ---- Contenu ---- */
+#main{max-width:1320px}
+h1{letter-spacing:-.6px}
+.page-title h1,.pro-header h1,.info-head h1{font-size:32px!important}
+.panel,.info-panel,.info-kpi,.pro-summary>div,.quick-card,.tool-card,.module-card,.stat,.card{border-radius:var(--m-radius)!important;border:1px solid var(--m-line)!important;background:var(--m-card)}
+.panel,.info-panel{overflow:hidden}
+.info-kpi,.pro-summary>div{padding:20px 22px!important}
+.info-kpi:hover,.module-card:hover,.tool-card:hover,.quick-card:hover{border-color:#B9CBDC!important}
+.info-kpi strong,.pro-summary strong{font-size:34px!important;letter-spacing:-1px}
+.btn{border-radius:10px!important;font-weight:600}
+.btn.primary{background:var(--m-blue)!important;border-color:var(--m-blue)!important}
+.btn.primary:hover{background:var(--m-deep)!important}
+input,select,textarea{border-radius:10px!important;background:#fff}
+.notice,details.notice,.demo-banner{border-radius:12px!important;border-width:1px!important;border-left-width:4px!important}
+/* Tableaux : en-tête Bleu DRON arrondi, lignes aérées, survol léger */
+table thead th{background:var(--m-blue)!important;color:#fff!important;font-size:11px!important;letter-spacing:.6px}
+.table-wrap{border-radius:var(--m-radius)}
+table tbody tr:hover td{background:#F8FAFC}
+table tbody tr.pv-row.pv-todo:hover td{background:#FFF1F1}table tbody tr.pv-row.pv-done:hover td{background:#F5F9E8}
+.badge,.pv-pill{border-radius:999px!important}
+/* Fenêtres */
+dialog{border-radius:18px!important;border:0!important}
+dialog::backdrop{background:rgba(0,30,60,.35);backdrop-filter:blur(2px)}
+/* Pied de page */
+footer{background:transparent!important;border-top:1px solid var(--m-line)!important}
+/* Mobile */
+@media(max-width:900px){body .sidebar{width:280px}.page-title h1,.pro-header h1,.info-head h1{font-size:26px!important}}
+@media (prefers-reduced-motion:no-preference){.info-kpi,.module-card,.tool-card,.quick-card,.btn,.nav-link{transition:background-color .15s,border-color .15s,color .15s}}

@@ -1,0 +1,2024 @@
+{
+  "updatedAt": "2026-10-02",
+  "notice": "Illustration du modèle : génération, motorisation, couleur, carrosserie et équipements peuvent différer du véhicule du parc.",
+  "models": {
+    "PEUGEOT208": {
+      "model": "Peugeot 208",
+      "status": "verified",
+      "photo": {
+        "file": "54177a1654b5eca8cecf.jpg",
+        "title": "Peugeot 208 PureTech 130 EAT8 Allure GT-Line (II) – f 17102021",
+        "modelTitle": "Peugeot 208",
+        "resolvedTitle": "Peugeot 208",
+        "source": "https://commons.wikimedia.org/wiki/File:Peugeot_208_PureTech_130_EAT8_Allure_GT-Line_(II)_%E2%80%93_f_17102021.jpg",
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "description": "Peugeot 208 PureTech 130 EAT8 Allure GT-Line (II)",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Peugeot_208_PureTech_130_EAT8_Allure_GT-Line_(II)_–_f_17102021.jpg"
+      }
+    },
+    "CITROENC4": {
+      "model": "Citroen C4",
+      "status": "verified",
+      "photo": {
+        "file": "786a5dea73e5daae8c8a.jpg",
+        "title": "Citroen C4 (2020) 1X7A5851",
+        "modelTitle": "Citroën C4",
+        "resolvedTitle": "Citroën C4",
+        "source": "https://commons.wikimedia.org/wiki/File:Citroen_C4_(2020)_1X7A5851.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Citroen_C4_(2020) in Stuttgart",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Citroen_C4_(2020)_1X7A5851.jpg"
+      }
+    },
+    "IVECODAILY": {
+      "model": "Iveco DAILY",
+      "status": "verified",
+      "photo": {
+        "file": "34b2f9b409c6622730e6.jpg",
+        "title": "2014 Iveco Daily 35 S13 MWB 2.3",
+        "modelTitle": "Iveco Daily",
+        "resolvedTitle": "Iveco Daily",
+        "source": "https://commons.wikimedia.org/wiki/File:2014_Iveco_Daily_35_S13_MWB_2.3.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2014 Iveco Daily 35 S13 MWB 2.3 Taken in Stratford-upon-Avon",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2014_Iveco_Daily_35_S13_MWB_2.3.jpg"
+      }
+    },
+    "CUPRABORN": {
+      "model": "Cupra BORN",
+      "status": "verified",
+      "photo": {
+        "file": "dbe76fffaa806c7a57d7.jpg",
+        "title": "Cupra Born – f 03042026",
+        "modelTitle": "Cupra Born",
+        "resolvedTitle": "Cupra Born",
+        "source": "https://commons.wikimedia.org/wiki/File:Cupra_Born_%E2%80%93_f_03042026.jpg",
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "description": "Cupra Born",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Cupra_Born_–_f_03042026.jpg"
+      }
+    },
+    "RENAULTCLIOV": {
+      "model": "Renault CLIO V",
+      "status": "verified",
+      "photo": {
+        "file": "681d3cb8fd416621829a.jpg",
+        "title": "Renault Clio (V, Facelift) – f 02092025",
+        "modelTitle": "Renault Clio V",
+        "resolvedTitle": "Renault Clio",
+        "source": "https://commons.wikimedia.org/wiki/File:Renault_Clio_(V,_Facelift)_%E2%80%93_f_02092025.jpg",
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "description": "Renault Clio (V, Facelift)",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Renault_Clio_(V,_Facelift)_–_f_02092025.jpg"
+      }
+    },
+    "RENAULTTRAFIC": {
+      "model": "Renault TRAFIC",
+      "status": "verified",
+      "photo": {
+        "file": "07fc6a1d78450b78c9e6.jpg",
+        "title": "2024 Renault Trafic LWB Premium front",
+        "modelTitle": "Renault Trafic",
+        "resolvedTitle": "Renault Trafic",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Renault_Trafic_LWB_Premium_front.jpg",
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2024 Renault Trafic LWB Premium. Looks like it has some features from the pro spec such as plastic door mirrors and some plastic moulding. Taken in Leichhardt NSW. This van was owned by my favourite cafe in Sydney I visit on holidays edited deets.",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2024_Renault_Trafic_LWB_Premium_front.jpg"
+      }
+    },
+    "AUDIQ6": {
+      "model": "Audi Q6",
+      "status": "verified",
+      "photo": {
+        "file": "dc42ed684e70e0e43d62.jpg",
+        "title": "Audi Q6 e-tron DSC 7829",
+        "modelTitle": "Audi Q6 e-tron",
+        "resolvedTitle": "Audi Q6 e-tron",
+        "source": "https://commons.wikimedia.org/wiki/File:Audi_Q6_e-tron_DSC_7829.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Audi Q6 e-tron in Stuttgart-Vaihingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Audi_Q6_e-tron_DSC_7829.jpg"
+      }
+    },
+    "CITROENJUMPY": {
+      "model": "Citroen JUMPY",
+      "status": "verified",
+      "photo": {
+        "file": "6f6a0b476a1b9fd30515.jpg",
+        "title": "2016 Citroen Dispatch 1000 BlueHDi X S 1.6 Front",
+        "modelTitle": "Citroën Jumpy",
+        "resolvedTitle": "Citroën Jumpy",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Citroen_Dispatch_1000_BlueHDi_X_S_1.6_Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2016 Citroen Dispatch 1000 BlueHDi X S 1.6 Front Taken in Leamington Spa",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2016_Citroen_Dispatch_1000_BlueHDi_X_S_1.6_Front.jpg"
+      }
+    },
+    "IVECO35C16": {
+      "model": "Iveco 35C16",
+      "status": "verified",
+      "photo": {
+        "file": "34b2f9b409c6622730e6.jpg",
+        "title": "2014 Iveco Daily 35 S13 MWB 2.3",
+        "modelTitle": "Iveco Daily",
+        "resolvedTitle": "Iveco Daily",
+        "source": "https://commons.wikimedia.org/wiki/File:2014_Iveco_Daily_35_S13_MWB_2.3.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2014 Iveco Daily 35 S13 MWB 2.3 Taken in Stratford-upon-Avon",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2014_Iveco_Daily_35_S13_MWB_2.3.jpg"
+      }
+    },
+    "AUDIQ3": {
+      "model": "Audi Q3",
+      "status": "verified",
+      "photo": {
+        "file": "566344bef4752472132c.jpg",
+        "title": "Audi Q3 F3 DSC 7494",
+        "modelTitle": "Audi Q3",
+        "resolvedTitle": "Audi Q3",
+        "source": "https://commons.wikimedia.org/wiki/File:Audi_Q3_F3_DSC_7494.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Audi Q3 F3 in Stuttgart-Vaihingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Audi_Q3_F3_DSC_7494.jpg"
+      }
+    },
+    "RENAULTKADJAR": {
+      "model": "Renault KADJAR",
+      "status": "verified",
+      "photo": {
+        "file": "daad309ed33613cbc1c4.jpg",
+        "title": "2016 Renault Kadjar Dynamique NAV DCi 1.5 Front",
+        "modelTitle": "Renault Kadjar",
+        "resolvedTitle": "Renault Kadjar",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Renault_Kadjar_Dynamique_NAV_DCi_1.5_Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2016 Renault Kadjar Dynamique NAV DCi 1.5 Front Taken in Stratford-upon-Avon",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2016_Renault_Kadjar_Dynamique_NAV_DCi_1.5_Front.jpg"
+      }
+    },
+    "VOLVOXC40": {
+      "model": "Volvo XC40",
+      "status": "verified",
+      "photo": {
+        "file": "37ae3be41b263d16700d.jpg",
+        "title": "2019 Volvo XC40 T5 Momentum in Bright Silver Metallic, front left, 2025-09-22",
+        "modelTitle": "Volvo XC40",
+        "resolvedTitle": "Volvo XC40",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Volvo_XC40_T5_Momentum_in_Bright_Silver_Metallic,_front_left,_2025-09-22.jpg",
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2019 Volvo XC40 T5 Momentum photographed in Sault Ste. Marie, Ontario, Canada.",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2019_Volvo_XC40_T5_Momentum_in_Bright_Silver_Metallic,_front_left,_2025-09-22.jpg"
+      }
+    },
+    "RENAULTTALISMAN": {
+      "model": "Renault TALISMAN",
+      "status": "verified",
+      "photo": {
+        "file": "bab5bde03fc111c3e36c.jpg",
+        "title": "Renault Talisman bei Albert Heijn Kerkrade 03",
+        "modelTitle": "Renault Talisman",
+        "resolvedTitle": "Renault Talisman",
+        "source": "https://commons.wikimedia.org/wiki/File:Renault_Talisman_bei_Albert_Heijn_Kerkrade_03.jpg",
+        "author": "Charles01",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Renault Talisman dans zone commercial Kerkrade, Pays Bas",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Renault_Talisman_bei_Albert_Heijn_Kerkrade_03.jpg"
+      }
+    },
+    "RENAULTCLIOIV": {
+      "model": "Renault CLIO IV",
+      "status": "verified",
+      "photo": {
+        "file": "b574515416884527df17.jpg",
+        "title": "2018 Renault Clio GT Line TCE 900cc Front",
+        "modelTitle": "Renault Clio IV",
+        "resolvedTitle": "Renault Clio IV",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Renault_Clio_GT_Line_TCE_900cc_Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2018 Renault Clio GT Line TCE 900cc Front Taken in Leamington Spa",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2018 Renault Clio GT Line TCE 900cc Front.jpg"
+      }
+    },
+    "MAN822": {
+      "model": "m.a.n. 8.22",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "RENAULTCAPTURII": {
+      "model": "Renault CAPTUR II",
+      "status": "verified",
+      "photo": {
+        "file": "5411733a16bd04b9c726.jpg",
+        "title": "2024 Renault Captur II Automesse Ludwigsburg 2024 IMG 1506",
+        "modelTitle": "Renault Captur",
+        "resolvedTitle": "Renault Captur",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Renault_Captur_II_Automesse_Ludwigsburg_2024_IMG_1506.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Renault Captur II (Phase II) at Automesse Ludwigsburg 2024",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2024_Renault_Captur_II_Automesse_Ludwigsburg_2024_IMG_1506.jpg"
+      }
+    },
+    "VOLVOV60": {
+      "model": "Volvo V60",
+      "status": "verified",
+      "photo": {
+        "file": "0412225f86175121c36b.jpg",
+        "title": "2018 Volvo V60 Inscription PRO D4 Automatic 2.0",
+        "modelTitle": "Volvo V60",
+        "resolvedTitle": "Volvo V60",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Volvo_V60_Inscription_PRO_D4_Automatic_2.0.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2018 Volvo V60 Inscription PRO D4 Automatic 2.0 Taken in Leamington Spa",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2018_Volvo_V60_Inscription_PRO_D4_Automatic_2.0.jpg"
+      }
+    },
+    "RENAULTCAPTUR": {
+      "model": "Renault CAPTUR",
+      "status": "verified",
+      "photo": {
+        "file": "5411733a16bd04b9c726.jpg",
+        "title": "2024 Renault Captur II Automesse Ludwigsburg 2024 IMG 1506",
+        "modelTitle": "Renault Captur",
+        "resolvedTitle": "Renault Captur",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Renault_Captur_II_Automesse_Ludwigsburg_2024_IMG_1506.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Renault Captur II (Phase II) at Automesse Ludwigsburg 2024",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2024_Renault_Captur_II_Automesse_Ludwigsburg_2024_IMG_1506.jpg"
+      }
+    },
+    "CITROENC5AIRCR": {
+      "model": "Citroen C5 AIRCR.",
+      "status": "verified",
+      "photo": {
+        "file": "da294dacefe04627ca1f.jpg",
+        "title": "2022 Citroën C5 Aircross Automesse Ludwigsburg 2024 IMG 1342",
+        "modelTitle": "Citroën C5 Aircross",
+        "resolvedTitle": "Citroën C5 Aircross",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_Citro%C3%ABn_C5_Aircross_Automesse_Ludwigsburg_2024_IMG_1342.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2022 Citroën C5 Aircross at Automesse Ludwigsburg 2024",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2022_Citroën_C5_Aircross_Automesse_Ludwigsburg_2024_IMG_1342.jpg"
+      }
+    },
+    "POLESTAR4": {
+      "model": "Polestar 4",
+      "status": "verified",
+      "photo": {
+        "file": "09ccb91900238cebfaf5.jpg",
+        "title": "Polestar 4 DSC 8232 (cropped 2)",
+        "modelTitle": "Polestar 4",
+        "resolvedTitle": "Polestar 4",
+        "source": "https://commons.wikimedia.org/wiki/File:Polestar_4_DSC_8232_(cropped_2).jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Polestar 4 in Stuttgart-Vaihingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Polestar_4_DSC_8232_(cropped_2).jpg"
+      }
+    },
+    "RENAULTKANGOO": {
+      "model": "Renault KANGOO",
+      "status": "verified",
+      "photo": {
+        "file": "2cb6d874de9bb01a2225.jpg",
+        "title": "2024 Renault Kangoo in Mineral White, front left, 06-12-2025",
+        "modelTitle": "Renault Kangoo",
+        "resolvedTitle": "Renault Kangoo",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Renault_Kangoo_in_Mineral_White,_front_left,_06-12-2025.jpg",
+        "author": "Cutlass",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "description": "2024 Renault Kangoo photographed in Dublin, Ireland.",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2024_Renault_Kangoo_in_Mineral_White,_front_left,_06-12-2025.jpg"
+      }
+    },
+    "FORDRANGER": {
+      "model": "Ford RANGER",
+      "status": "verified",
+      "photo": {
+        "file": "cc58e329ab0edf358f16.jpg",
+        "title": "2007 Ford Ranger Thunder TDCI Automatic 3.0 Front",
+        "modelTitle": "Ford Ranger (international)",
+        "resolvedTitle": "Ford Ranger (international)",
+        "source": "https://commons.wikimedia.org/wiki/File:2007_Ford_Ranger_Thunder_TDCI_Automatic_3.0_Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2007 Ford Ranger Thunder TDCI Automatic 3.0 Front Taken in Warwick",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2007_Ford_Ranger_Thunder_TDCI_Automatic_3.0_Front.jpg"
+      }
+    },
+    "FORDRANGER4": {
+      "model": "Ford RANGER 4",
+      "status": "verified",
+      "photo": {
+        "file": "57dff3d63930b4bbdc1e.jpg",
+        "title": "Ford Ranger (T6, P703) Wildtrak IMG 7320",
+        "modelTitle": "Ford Ranger",
+        "resolvedTitle": "Ford Ranger",
+        "source": "https://commons.wikimedia.org/wiki/File:Ford_Ranger_(T6,_P703)_Wildtrak_IMG_7320.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Ford Ranger (T6, P703) Wildtrak in Böblingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Ford Ranger (T6, P703) Wildtrak IMG 7320.jpg"
+      }
+    },
+    "BYDSEALU": {
+      "model": "BYD SEAL U",
+      "status": "verified",
+      "photo": {
+        "file": "fa6d4651db9c9f35642b.jpg",
+        "title": "BYD Seal U IAA 2023 1X7A0045",
+        "modelTitle": "BYD Seal U",
+        "resolvedTitle": "BYD Seal U",
+        "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_U_IAA_2023_1X7A0045.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "BYD Seal U at IAA 2023",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "BYD Seal U IAA 2023 1X7A0045.jpg"
+      }
+    },
+    "RENAULTKANGOOVAN": {
+      "model": "Renault Kangoo Van",
+      "status": "verified",
+      "photo": {
+        "file": "2cb6d874de9bb01a2225.jpg",
+        "title": "2024 Renault Kangoo in Mineral White, front left, 06-12-2025",
+        "modelTitle": "Renault Kangoo",
+        "resolvedTitle": "Renault Kangoo",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Renault_Kangoo_in_Mineral_White,_front_left,_06-12-2025.jpg",
+        "author": "Cutlass",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "description": "2024 Renault Kangoo photographed in Dublin, Ireland.",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2024_Renault_Kangoo_in_Mineral_White,_front_left,_06-12-2025.jpg"
+      }
+    },
+    "RENAULTMEGANEETECH": {
+      "model": "Renault MEGANE Etech",
+      "status": "verified",
+      "photo": {
+        "file": "d587289757ade03faa09.jpg",
+        "title": "Renault Mégane E-Tech IMG 4064",
+        "modelTitle": "Renault Mégane E-Tech Electric",
+        "resolvedTitle": "Renault Megane E-Tech Electric",
+        "source": "https://commons.wikimedia.org/wiki/File:Renault_M%C3%A9gane_E-Tech_IMG_4064.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Renault_Mégane_E-Tech in Stuttgart-Vaihingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Renault_Mégane_E-Tech_IMG_4064.jpg"
+      }
+    },
+    "RENAULTAUSTRAL": {
+      "model": "Renault AUSTRAL",
+      "status": "verified",
+      "photo": {
+        "file": "0f9c772cc3275d005a91.jpg",
+        "title": "Renault Austral 1X7A6753",
+        "modelTitle": "Renault Austral",
+        "resolvedTitle": "Renault Austral",
+        "source": "https://commons.wikimedia.org/wiki/File:Renault_Austral_1X7A6753.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Renault Austral in Stuttgart-Vaihingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Renault_Austral_1X7A6753.jpg"
+      }
+    },
+    "SKODASUPERB": {
+      "model": "Skoda SUPERB",
+      "status": "verified",
+      "photo": {
+        "file": "8b50f2fab02e25251a4a.jpg",
+        "title": "Skoda Superb L&K (IV) – f 12042026",
+        "modelTitle": "Škoda Superb",
+        "resolvedTitle": "Škoda Superb",
+        "source": "https://commons.wikimedia.org/wiki/File:Skoda_Superb_L%26K_(IV)_%E2%80%93_f_12042026.jpg",
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "description": "Skoda Superb L&K (IV)",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Skoda_Superb_L&K_(IV)_–_f_12042026.jpg"
+      }
+    },
+    "SKODAENYAQ": {
+      "model": "Skoda ENYAQ",
+      "status": "verified",
+      "photo": {
+        "file": "a99a324b3481ddd605e4.jpg",
+        "title": "Škoda Enyaq IMG 1190",
+        "modelTitle": "Škoda Enyaq",
+        "resolvedTitle": "Škoda Enyaq",
+        "source": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Enyaq_IMG_1190.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Škoda Enyaq in Stuttgart",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Škoda_Enyaq_IMG_1190.jpg"
+      }
+    },
+    "RENAULTKANGOOIII": {
+      "model": "Renault KANGOO III",
+      "status": "verified",
+      "photo": {
+        "file": "2cb6d874de9bb01a2225.jpg",
+        "title": "2024 Renault Kangoo in Mineral White, front left, 06-12-2025",
+        "modelTitle": "Renault Kangoo",
+        "resolvedTitle": "Renault Kangoo",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Renault_Kangoo_in_Mineral_White,_front_left,_06-12-2025.jpg",
+        "author": "Cutlass",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "description": "2024 Renault Kangoo photographed in Dublin, Ireland.",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2024_Renault_Kangoo_in_Mineral_White,_front_left,_06-12-2025.jpg"
+      }
+    },
+    "RENAULTMEGANEETECHELECTRIC": {
+      "model": "Renault MEGANE E-TECH ELECTRIC",
+      "status": "verified",
+      "photo": {
+        "file": "d587289757ade03faa09.jpg",
+        "title": "Renault Mégane E-Tech IMG 4064",
+        "modelTitle": "Renault Mégane E-Tech Electric",
+        "resolvedTitle": "Renault Megane E-Tech Electric",
+        "source": "https://commons.wikimedia.org/wiki/File:Renault_M%C3%A9gane_E-Tech_IMG_4064.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Renault_Mégane_E-Tech in Stuttgart-Vaihingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Renault_Mégane_E-Tech_IMG_4064.jpg"
+      }
+    },
+    "ISUZUNONRENSEIGNE": {
+      "model": "Isuzu Non renseigné",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "PEUGEOT308": {
+      "model": "Peugeot 308",
+      "status": "verified",
+      "photo": {
+        "file": "1ec95238f63993f8d3a6.jpg",
+        "title": "2022 - Peugeot 308 III (C) - 121",
+        "modelTitle": "Peugeot 308",
+        "resolvedTitle": "Peugeot 308",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_-_Peugeot_308_III_(C)_-_121.jpg",
+        "author": "A.BourgeoisP",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Peugeot 308 C GT Pack, 2020, engine 1.5 BlueHDi 130 hp - Automatic transmission EAT8.",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2022_-_Peugeot_308_III_(C)_-_121.jpg"
+      }
+    },
+    "VOLKSWAGENCADDY": {
+      "model": "Volkswagen CADDY",
+      "status": "verified",
+      "photo": {
+        "file": "f2412219f507f93b9579.jpg",
+        "title": "Volkswagen Caddy Maxi postfacelift in Deidesheim",
+        "modelTitle": "Volkswagen Caddy",
+        "resolvedTitle": "Volkswagen Caddy",
+        "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Caddy_Maxi_postfacelift_in_Deidesheim.jpg",
+        "author": "Charles01",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Volkswagen Caddy Maxi postfacelift",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Volkswagen_Caddy_Maxi_postfacelift_in_Deidesheim.jpg"
+      }
+    },
+    "IVECO35C15": {
+      "model": "Iveco 35C15",
+      "status": "verified",
+      "photo": {
+        "file": "34b2f9b409c6622730e6.jpg",
+        "title": "2014 Iveco Daily 35 S13 MWB 2.3",
+        "modelTitle": "Iveco Daily",
+        "resolvedTitle": "Iveco Daily",
+        "source": "https://commons.wikimedia.org/wiki/File:2014_Iveco_Daily_35_S13_MWB_2.3.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2014 Iveco Daily 35 S13 MWB 2.3 Taken in Stratford-upon-Avon",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2014_Iveco_Daily_35_S13_MWB_2.3.jpg"
+      }
+    },
+    "RENAULTSCENICETECHELECTRIC": {
+      "model": "Renault SCENIC E-TECH ELECTRIC",
+      "status": "verified",
+      "photo": {
+        "file": "fb9a5e20b3f8a28d3864.jpg",
+        "title": "Renault Scénic E-Tech IMG 9794",
+        "modelTitle": "Renault Scénic E-Tech",
+        "resolvedTitle": "Renault Scénic E-Tech",
+        "source": "https://commons.wikimedia.org/wiki/File:Renault_Sc%C3%A9nic_E-Tech_IMG_9794.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Renault Scénic E-Tech in Stuttgart-Vaihingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Renault Scénic E-Tech IMG 9794.jpg"
+      }
+    },
+    "RENAULTMASTER": {
+      "model": "Renault MASTER",
+      "status": "verified",
+      "photo": {
+        "file": "1def089899e9c3c957cd.jpg",
+        "title": "2025 Renault Master in Urban Grey, front right, 06-12-2025",
+        "modelTitle": "Renault Master",
+        "resolvedTitle": "Renault Master",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_Renault_Master_in_Urban_Grey,_front_right,_06-12-2025.jpg",
+        "author": "Cutlass",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "description": "2025 Renault Master photographed in Dublin, Ireland.",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2025_Renault_Master_in_Urban_Grey,_front_right,_06-12-2025.jpg"
+      }
+    },
+    "VOLKSWAGENTIGUAN": {
+      "model": "Volkswagen TIGUAN",
+      "status": "verified",
+      "photo": {
+        "file": "e76f0e32a5d36f61d4e9.jpg",
+        "title": "Volkswagen Tiguan III IMG 8823 (cropped)",
+        "modelTitle": "Volkswagen Tiguan",
+        "resolvedTitle": "Volkswagen Tiguan",
+        "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_IMG_8823_(cropped).jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Volkswagen Tiguan III in Böblingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Volkswagen_Tiguan_III_IMG_8823_(cropped).jpg"
+      }
+    },
+    "MERCEDESSPRINTER": {
+      "model": "Mercedes SPRINTER",
+      "status": "verified",
+      "photo": {
+        "file": "14c3d69d4fe5d852c32e.jpg",
+        "title": "2019 Mercedes-Benz Sprinter 314 CDi 2.1",
+        "modelTitle": "Mercedes-Benz Sprinter",
+        "resolvedTitle": "Mercedes-Benz Sprinter",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Mercedes-Benz_Sprinter_314_CDi_2.1.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2019 Mercedes-Benz Sprinter 314 CDi 2.1 Taken in Leamington Spa",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2019_Mercedes-Benz_Sprinter_314_CDi_2.1.jpg"
+      }
+    },
+    "VOLKSWAGENTRANSPORTER": {
+      "model": "Volkswagen TRANSPORTER",
+      "status": "verified",
+      "photo": {
+        "file": "6648612470f003779dac.jpg",
+        "title": "2017 Volkswagen Transporter BlueMotion",
+        "modelTitle": "Volkswagen Transporter",
+        "resolvedTitle": "Volkswagen Transporter",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Volkswagen_Transporter_BlueMotion.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2017 Volkswagen Transporter BlueMotion Taken in Warwick",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2017_Volkswagen_Transporter_BlueMotion.jpg"
+      }
+    },
+    "FIATDUCATO": {
+      "model": "Fiat DUCATO",
+      "status": "verified",
+      "photo": {
+        "file": "df78de691df21b3bcbcc.jpg",
+        "title": "Fiat e-Ducato 1X7A0350",
+        "modelTitle": "Fiat Ducato",
+        "resolvedTitle": "Fiat Ducato",
+        "source": "https://commons.wikimedia.org/wiki/File:Fiat_e-Ducato_1X7A0350.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Fiat_e-Ducato in Böblingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Fiat_e-Ducato_1X7A0350.jpg"
+      }
+    },
+    "IVECO35CJPM": {
+      "model": "Iveco 35C JPM",
+      "status": "verified",
+      "photo": {
+        "file": "34b2f9b409c6622730e6.jpg",
+        "title": "2014 Iveco Daily 35 S13 MWB 2.3",
+        "modelTitle": "Iveco Daily",
+        "resolvedTitle": "Iveco Daily",
+        "source": "https://commons.wikimedia.org/wiki/File:2014_Iveco_Daily_35_S13_MWB_2.3.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2014 Iveco Daily 35 S13 MWB 2.3 Taken in Stratford-upon-Avon",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2014_Iveco_Daily_35_S13_MWB_2.3.jpg"
+      }
+    },
+    "DAUDIN3502D": {
+      "model": "daudin 3502D",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "LABBEROTIEL": {
+      "model": "labbe rotiel",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "YSMBASEVIE": {
+      "model": "ysm BASE VIE",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "VOLKSWAGENGOLF": {
+      "model": "Volkswagen GOLF",
+      "status": "verified",
+      "photo": {
+        "file": "5ce57907c8912f4614ce.jpg",
+        "title": "2020 Volkswagen Golf Style 1.5 Front",
+        "modelTitle": "Volkswagen Golf",
+        "resolvedTitle": "Volkswagen Golf",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2020 Volkswagen Golf Style 1.5 Front Taken in Leamington Spa",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2020_Volkswagen_Golf_Style_1.5_Front.jpg"
+      }
+    },
+    "IVECOAD190SP": {
+      "model": "Iveco AD190S/P",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "IVECO35C18": {
+      "model": "Iveco 35C18",
+      "status": "verified",
+      "photo": {
+        "file": "34b2f9b409c6622730e6.jpg",
+        "title": "2014 Iveco Daily 35 S13 MWB 2.3",
+        "modelTitle": "Iveco Daily",
+        "resolvedTitle": "Iveco Daily",
+        "source": "https://commons.wikimedia.org/wiki/File:2014_Iveco_Daily_35_S13_MWB_2.3.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2014 Iveco Daily 35 S13 MWB 2.3 Taken in Stratford-upon-Avon",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2014_Iveco_Daily_35_S13_MWB_2.3.jpg"
+      }
+    },
+    "DAUDIN2502D": {
+      "model": "daudin 2502D",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "TOYOTAHILUX": {
+      "model": "Toyota HILUX",
+      "status": "verified",
+      "photo": {
+        "file": "33a56481c7529637ae99.jpg",
+        "title": "2016 Toyota HiLux Invincible D-4D 4WD 2.4 Front",
+        "modelTitle": "Toyota Hilux",
+        "resolvedTitle": "Toyota Hilux",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Toyota_HiLux_Invincible_D-4D_4WD_2.4_Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2016 HiLux Invincible D-4D 4WD 2.4 Front Taken in Warwick",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2016_Toyota_HiLux_Invincible_D-4D_4WD_2.4_Front.jpg"
+      }
+    },
+    "YSMBASSEVIE": {
+      "model": "ysm BASSE VIE",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "ERDEERDE": {
+      "model": "erde ERDE",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "MAN718": {
+      "model": "MAN 7.18",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "BOEGLINB350": {
+      "model": "boeglin B350",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "EUROMODULE": {
+      "model": "euromodule",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "MITSUBISHIL200": {
+      "model": "Mitsubishi L 200",
+      "status": "verified",
+      "photo": {
+        "file": "37ae5242cb0db833211c.jpg",
+        "title": "Mitsubishi Triton LC 2.4 GLS 2WD Blade Silver Metallic (cropped)",
+        "modelTitle": "Mitsubishi Triton",
+        "resolvedTitle": "Mitsubishi Triton",
+        "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Triton_LC_2.4_GLS_2WD_Blade_Silver_Metallic_(cropped).jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Blade Silver Metallic Mitsubishi Triton LC 2.4 GLS 2WD",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Mitsubishi_Triton_LC_2.4_GLS_2WD_Blade_Silver_Metallic_(cropped).jpg"
+      }
+    },
+    "CITROENJUMPERCAMIONNETTE22BLUEHDI140140CH": {
+      "model": "Citroen JUMPER Camionnette 2.2 BlueHDi 140 (140Ch)",
+      "status": "verified",
+      "photo": {
+        "file": "b2f8dcb13273e4cda9cf.jpg",
+        "title": "Citroën Jumper (2014) IMG 0456",
+        "modelTitle": "Citroën Jumper",
+        "resolvedTitle": "Citroën Jumper",
+        "source": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Jumper_(2014)_IMG_0456.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Citroën Jumper (2014) in Stuttgart-Vaihingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Citroën Jumper (2014) IMG 0456.jpg"
+      }
+    },
+    "YSM": {
+      "model": "ysm",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "JCREQUIPE": {
+      "model": "jcr equipe",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "REMORQUESDMS": {
+      "model": "remorques dms",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "RENAULTCLIO": {
+      "model": "Renault CLIO",
+      "status": "verified",
+      "photo": {
+        "file": "681d3cb8fd416621829a.jpg",
+        "title": "Renault Clio (V, Facelift) – f 02092025",
+        "modelTitle": "Renault Clio",
+        "resolvedTitle": "Renault Clio",
+        "source": "https://commons.wikimedia.org/wiki/File:Renault_Clio_(V,_Facelift)_%E2%80%93_f_02092025.jpg",
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "description": "Renault Clio (V, Facelift)",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Renault_Clio_(V,_Facelift)_–_f_02092025.jpg"
+      }
+    },
+    "RENAULTZOE": {
+      "model": "Renault ZOE",
+      "status": "verified",
+      "photo": {
+        "file": "19cd0f7bdb5b68821ba5.jpg",
+        "title": "Renault Zoe R110 Z.E. 50 Experience (Facelift) – f 22112020",
+        "modelTitle": "Renault Zoe",
+        "resolvedTitle": "Renault Zoe",
+        "source": "https://commons.wikimedia.org/wiki/File:Renault_Zoe_R110_Z.E._50_Experience_(Facelift)_%E2%80%93_f_22112020.jpg",
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "description": "Renault Zoe R110 Z.E. 50 Experience (Facelift)",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Renault_Zoe_R110_Z.E._50_Experience_(Facelift)_–_f_22112020.jpg"
+      }
+    },
+    "VOLKSWAGENCRAFTER": {
+      "model": "Volkswagen CRAFTER",
+      "status": "verified",
+      "photo": {
+        "file": "c3c2e1db66bab8aec544.jpg",
+        "title": "2017 Volkswagen Crafter CR35 Trendline TD 2.0 Front",
+        "modelTitle": "Volkswagen Crafter",
+        "resolvedTitle": "Volkswagen Crafter",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Volkswagen_Crafter_CR35_Trendline_TD_2.0_Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2017 Volkswagen Crafter CR35 Trendline TD 2.0 Front Taken in Leamington Spa",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2017_Volkswagen_Crafter_CR35_Trendline_TD_2.0_Front.jpg"
+      }
+    },
+    "RENAULTMASTERRT": {
+      "model": "Renault MASTER RT",
+      "status": "verified",
+      "photo": {
+        "file": "1def089899e9c3c957cd.jpg",
+        "title": "2025 Renault Master in Urban Grey, front right, 06-12-2025",
+        "modelTitle": "Renault Master",
+        "resolvedTitle": "Renault Master",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_Renault_Master_in_Urban_Grey,_front_right,_06-12-2025.jpg",
+        "author": "Cutlass",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "description": "2025 Renault Master photographed in Dublin, Ireland.",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2025_Renault_Master_in_Urban_Grey,_front_right,_06-12-2025.jpg"
+      }
+    },
+    "VOLVOV60CROSSCOUNTRY": {
+      "model": "Volvo V60 CROSS COUNTRY",
+      "status": "verified",
+      "photo": {
+        "file": "0412225f86175121c36b.jpg",
+        "title": "2018 Volvo V60 Inscription PRO D4 Automatic 2.0",
+        "modelTitle": "Volvo V60",
+        "resolvedTitle": "Volvo V60",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Volvo_V60_Inscription_PRO_D4_Automatic_2.0.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2018 Volvo V60 Inscription PRO D4 Automatic 2.0 Taken in Leamington Spa",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2018_Volvo_V60_Inscription_PRO_D4_Automatic_2.0.jpg"
+      }
+    },
+    "GRECAVEKE500": {
+      "model": "Grécav EKE 500",
+      "status": "verified",
+      "photo": {
+        "file": "75790ce0a0125683802c.jpg",
+        "title": "2002 Grecav EKE diesel in gold, front left",
+        "modelTitle": "Grecav EKE",
+        "resolvedTitle": "Grecav EKE",
+        "source": "https://commons.wikimedia.org/wiki/File:2002_Grecav_EKE_diesel_in_gold,_front_left.jpg",
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Left front view of a 2002 Grecav EKE. 505cc diesel with 5hp, 350kg.",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2002 Grecav EKE diesel in gold, front left.jpg"
+      }
+    },
+    "DACIADUSTER": {
+      "model": "Dacia DUSTER",
+      "status": "verified",
+      "photo": {
+        "file": "a16c9642f4131388a8bb.jpg",
+        "title": "Dacia Duster TCe 130 Extreme (III) – f 13102024",
+        "modelTitle": "Dacia Duster",
+        "resolvedTitle": "Dacia Duster",
+        "source": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_TCe_130_Extreme_(III)_%E2%80%93_f_13102024.jpg",
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "description": "Dacia Duster TCe 130 Extreme (III)",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Dacia_Duster_TCe_130_Extreme_(III)_–_f_13102024.jpg"
+      }
+    },
+    "VOLKSWAGENPASSAT": {
+      "model": "Volkswagen PASSAT",
+      "status": "verified",
+      "photo": {
+        "file": "ffec7a02b3a73827fee4.jpg",
+        "title": "VW Passat Variant Elegance (B9) – f 18052025",
+        "modelTitle": "Volkswagen Passat",
+        "resolvedTitle": "Volkswagen Passat",
+        "source": "https://commons.wikimedia.org/wiki/File:VW_Passat_Variant_Elegance_(B9)_%E2%80%93_f_18052025.jpg",
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "description": "VW Passat Variant Elegance (B9)",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "VW_Passat_Variant_Elegance_(B9)_–_f_18052025.jpg"
+      }
+    },
+    "DACIALOGAN": {
+      "model": "Dacia LOGAN",
+      "status": "verified",
+      "photo": {
+        "file": "44a8efbcb6e93f3fea6f.jpg",
+        "title": "Dacia Logan 2023 Front 2 (cropped)",
+        "modelTitle": "Dacia Logan",
+        "resolvedTitle": "Dacia Logan",
+        "source": "https://commons.wikimedia.org/wiki/File:Dacia_Logan_2023_Front_2_(cropped).jpg",
+        "author": "Mihnea Lazăr",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Photo of the front end of the 2023 Dacia Logan (third generation).",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Dacia_Logan_2023_Front_2_(cropped).jpg"
+      }
+    },
+    "ISUZUDMAX": {
+      "model": "Isuzu D-MAX",
+      "status": "verified",
+      "photo": {
+        "file": "6f1bcb720c4507f42f7e.jpg",
+        "title": "Isuzu D-Max (third generation) autoMOBIL Tübingen 2025 DSC 2758",
+        "modelTitle": "Isuzu D-Max",
+        "resolvedTitle": "Isuzu D-Max",
+        "source": "https://commons.wikimedia.org/wiki/File:Isuzu_D-Max_(third_generation)_autoMOBIL_T%C3%BCbingen_2025_DSC_2758.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Isuzu D-Max (third generation) at autoMOBIL Tübingen 2025",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Isuzu_D-Max_(third_generation)_autoMOBIL_Tübingen_2025_DSC_2758.jpg"
+      }
+    },
+    "VOLKSWAGENTRANSPORT": {
+      "model": "Volkswagen TRANSPORT",
+      "status": "verified",
+      "photo": {
+        "file": "6648612470f003779dac.jpg",
+        "title": "2017 Volkswagen Transporter BlueMotion",
+        "modelTitle": "Volkswagen Transporter",
+        "resolvedTitle": "Volkswagen Transporter",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Volkswagen_Transporter_BlueMotion.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2017 Volkswagen Transporter BlueMotion Taken in Warwick",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2017_Volkswagen_Transporter_BlueMotion.jpg"
+      }
+    },
+    "RENAULTEXPRESSV": {
+      "model": "Renault EXPRESS V",
+      "status": "verified",
+      "photo": {
+        "file": "0049183583e4e88eafd5.jpg",
+        "title": "Renault-Express-Van-2021-front",
+        "modelTitle": "Renault Express Van",
+        "resolvedTitle": "Renault Express Van",
+        "source": "https://commons.wikimedia.org/wiki/File:Renault-Express-Van-2021-front.jpg",
+        "author": "JanekJankowski",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Renault Express Van",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Renault-Express-Van-2021-front.jpg"
+      }
+    },
+    "CITROENC43": {
+      "model": "Citroen C4 - 3",
+      "status": "verified",
+      "photo": {
+        "file": "786a5dea73e5daae8c8a.jpg",
+        "title": "Citroen C4 (2020) 1X7A5851",
+        "modelTitle": "Citroën C4",
+        "resolvedTitle": "Citroën C4",
+        "source": "https://commons.wikimedia.org/wiki/File:Citroen_C4_(2020)_1X7A5851.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Citroen_C4_(2020) in Stuttgart",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Citroen_C4_(2020)_1X7A5851.jpg"
+      }
+    },
+    "RENAULTMEGANE": {
+      "model": "Renault MEGANE",
+      "status": "verified",
+      "photo": {
+        "file": "ede805b7e8b830e80ba3.jpg",
+        "title": "2017 Renault Megane Dynamique S NAV DC 1.5 Front",
+        "modelTitle": "Renault Mégane",
+        "resolvedTitle": "Renault Mégane",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Renault_Megane_Dynamique_S_NAV_DC_1.5_Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2017 Renault Megane Dynamique S NAV DC 1.5 Front Taken in Leamington Spa",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2017_Renault_Megane_Dynamique_S_NAV_DC_1.5_Front.jpg"
+      }
+    },
+    "RENAULTTRAFIC3COURT": {
+      "model": "Renault TRAFIC 3 COURT",
+      "status": "verified",
+      "photo": {
+        "file": "07fc6a1d78450b78c9e6.jpg",
+        "title": "2024 Renault Trafic LWB Premium front",
+        "modelTitle": "Renault Trafic",
+        "resolvedTitle": "Renault Trafic",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Renault_Trafic_LWB_Premium_front.jpg",
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2024 Renault Trafic LWB Premium. Looks like it has some features from the pro spec such as plastic door mirrors and some plastic moulding. Taken in Leichhardt NSW. This van was owned by my favourite cafe in Sydney I visit on holidays edited deets.",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2024_Renault_Trafic_LWB_Premium_front.jpg"
+      }
+    },
+    "TOYOTARAV4": {
+      "model": "Toyota RAV4",
+      "status": "verified",
+      "photo": {
+        "file": "a5de6cbd7fae09046a9d.jpg",
+        "title": "2024 Toyota RAV4 Prime XSE Premium in Silver Sky with Midnight Black roof, front left",
+        "modelTitle": "Toyota RAV4",
+        "resolvedTitle": "Toyota RAV4",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Toyota_RAV4_Prime_XSE_Premium_in_Silver_Sky_with_Midnight_Black_roof,_front_left.jpg",
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "A 2024 Toyota RAV4 Prime XSE Premium in Silver Sky Metallic w/ Midnight Black Metallic roof in Long Island City, NY. Built in Nagakusa, Japan.",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2024_Toyota_RAV4_Prime_XSE_Premium_in_Silver_Sky_with_Midnight_Black_roof,_front_left.jpg"
+      }
+    },
+    "SKODAKODIAQ": {
+      "model": "Skoda KODIAQ",
+      "status": "verified",
+      "photo": {
+        "file": "56284e0b0b7b449652ea.jpg",
+        "title": "Škoda Kodiaq II IMG 9825",
+        "modelTitle": "Škoda Kodiaq",
+        "resolvedTitle": "Škoda Kodiaq",
+        "source": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Kodiaq_II_IMG_9825.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Škoda Kodiaq II in Böblingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Škoda_Kodiaq_II_IMG_9825.jpg"
+      }
+    },
+    "TOYOTACOROLLA": {
+      "model": "Toyota COROLLA",
+      "status": "verified",
+      "photo": {
+        "file": "a7807139111429e918ac.jpg",
+        "title": "Toyota Corolla Hybrid (E210) IMG 4338",
+        "modelTitle": "Toyota Corolla",
+        "resolvedTitle": "Toyota Corolla",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Hybrid_(E210)_IMG_4338.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Toyota_Corolla_Hybrid_(E210) in Stuttgart-Vaihingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Toyota_Corolla_Hybrid_(E210)_IMG_4338.jpg"
+      }
+    },
+    "IVECO35C13": {
+      "model": "Iveco 35C13",
+      "status": "verified",
+      "photo": {
+        "file": "34b2f9b409c6622730e6.jpg",
+        "title": "2014 Iveco Daily 35 S13 MWB 2.3",
+        "modelTitle": "Iveco Daily",
+        "resolvedTitle": "Iveco Daily",
+        "source": "https://commons.wikimedia.org/wiki/File:2014_Iveco_Daily_35_S13_MWB_2.3.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2014 Iveco Daily 35 S13 MWB 2.3 Taken in Stratford-upon-Avon",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2014_Iveco_Daily_35_S13_MWB_2.3.jpg"
+      }
+    },
+    "PEUGEOT3008": {
+      "model": "Peugeot 3008",
+      "status": "verified",
+      "photo": {
+        "file": "a89592ab8baa49217348.jpg",
+        "title": "Peugeot e-3008 Automesse Ludwigsburg 2024 IMG 1537",
+        "modelTitle": "Peugeot 3008",
+        "resolvedTitle": "Peugeot 3008",
+        "source": "https://commons.wikimedia.org/wiki/File:Peugeot_e-3008_Automesse_Ludwigsburg_2024_IMG_1537.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Peugeot e-3008 at Automesse Ludwigsburg 2024",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Peugeot_e-3008_Automesse_Ludwigsburg_2024_IMG_1537.jpg"
+      }
+    },
+    "RENAULTTWINGO": {
+      "model": "Renault TWINGO",
+      "status": "verified",
+      "photo": {
+        "file": "c0ee2f371f5b7814a31a.jpg",
+        "title": "Renault Twingo Dynamique (III) – Frontansicht, 24. Oktober 2015, Münster",
+        "modelTitle": "Renault Twingo",
+        "resolvedTitle": "Renault Twingo",
+        "source": "https://commons.wikimedia.org/wiki/File:Renault_Twingo_Dynamique_(III)_%E2%80%93_Frontansicht,_24._Oktober_2015,_M%C3%BCnster.jpg",
+        "author": "M 93",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "description": "Renault Twingo Dynamique (III)",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Renault_Twingo_Dynamique_(III)_–_Frontansicht,_24._Oktober_2015,_Münster.jpg"
+      }
+    },
+    "RENAULTMEGANESCENIC": {
+      "model": "Renault MEGANE SCENIC",
+      "status": "verified",
+      "photo": {
+        "file": "81c170c2798d219e9afa.png",
+        "title": "1998 Renault Mégane Scénic 1.6E Auto - Front - 22-05-2020",
+        "modelTitle": "Renault Mégane Scénic",
+        "resolvedTitle": "Renault Mégane Scénic",
+        "source": "https://commons.wikimedia.org/wiki/File:1998_Renault_M%C3%A9gane_Sc%C3%A9nic_1.6E_Auto_-_Front_-_22-05-2020.png",
+        "author": "DieselFordMondeo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "1998 Renault Mégane Scénic 1.6E Automatic",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "1998 Renault Mégane Scénic 1.6E Auto - Front - 22-05-2020.png"
+      }
+    },
+    "TOYOTAYARISCROSS": {
+      "model": "Toyota YARIS CROSS",
+      "status": "verified",
+      "photo": {
+        "file": "f02c5565e95fa517b2ab.jpg",
+        "title": "Toyota Yaris Cross Hybrid (XP210) 1X7A1846",
+        "modelTitle": "Toyota Yaris Cross",
+        "resolvedTitle": "Toyota Yaris Cross",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Yaris_Cross_Hybrid_(XP210)_1X7A1846.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Toyota Yaris Cross Hybrid (XP210) in Stuttgart",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Toyota_Yaris_Cross_Hybrid_(XP210)_1X7A1846.jpg"
+      }
+    },
+    "FORDTRANSIT": {
+      "model": "Ford TRANSIT",
+      "status": "verified",
+      "photo": {
+        "file": "15153d8e6cd214a55ed3.jpg",
+        "title": "2016 Ford Transit 350 2.2",
+        "modelTitle": "Ford Transit",
+        "resolvedTitle": "Ford Transit",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Ford_Transit_350_2.2.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2016 Ford Transit 350 L3 H3 2.2 Taken in Solihull",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2016_Ford_Transit_350_2.2.jpg"
+      }
+    },
+    "VOLKSWAGENGOLFGTE": {
+      "model": "Volkswagen GOLF GTE",
+      "status": "verified",
+      "photo": {
+        "file": "5ce57907c8912f4614ce.jpg",
+        "title": "2020 Volkswagen Golf Style 1.5 Front",
+        "modelTitle": "Volkswagen Golf",
+        "resolvedTitle": "Volkswagen Golf",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2020 Volkswagen Golf Style 1.5 Front Taken in Leamington Spa",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2020_Volkswagen_Golf_Style_1.5_Front.jpg"
+      }
+    },
+    "FUSOCANTER": {
+      "model": "Fuso CANTER",
+      "status": "verified",
+      "photo": {
+        "file": "221c28d5a461c081d7d3.jpg",
+        "title": "Fuso Canter 3C13, 8th Generation",
+        "modelTitle": "Mitsubishi Fuso Canter",
+        "resolvedTitle": "Mitsubishi Fuso Canter",
+        "source": "https://commons.wikimedia.org/wiki/File:Fuso_Canter_3C13,_8th_Generation.jpg",
+        "author": "Juligarcibs",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Fuso Canter 3C13, 8th Generation in Dueñas, Spain.",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Fuso_Canter_3C13,_8th_Generation.jpg"
+      }
+    },
+    "CITROENBERLINGO": {
+      "model": "Citroen BERLINGO",
+      "status": "verified",
+      "photo": {
+        "file": "e1899c749c2a95937a38.jpg",
+        "title": "Citroën Berlingo XL BlueHDi 130 EAT8 Shine XTR (III) – f 02012021",
+        "modelTitle": "Citroën Berlingo",
+        "resolvedTitle": "Citroën Berlingo",
+        "source": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Berlingo_XL_BlueHDi_130_EAT8_Shine_XTR_(III)_%E2%80%93_f_02012021.jpg",
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "description": "Citroën Berlingo XL BlueHDi 130 EAT8 Shine XTR (III)",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Citroën_Berlingo_XL_BlueHDi_130_EAT8_Shine_XTR_(III)_–_f_02012021.jpg"
+      }
+    },
+    "PEUGEOTPARTNER": {
+      "model": "Peugeot PARTNER",
+      "status": "verified",
+      "photo": {
+        "file": "6261e3127771da9d5ca5.jpg",
+        "title": "Peugeot e-Partner Auto Zuerich 2023 1X7A1427",
+        "modelTitle": "Peugeot Partner",
+        "resolvedTitle": "Peugeot Partner",
+        "source": "https://commons.wikimedia.org/wiki/File:Peugeot_e-Partner_Auto_Zuerich_2023_1X7A1427.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Peugeot e-Partner at Auto Zürich 2023",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Peugeot e-Partner Auto Zuerich 2023 1X7A1427.jpg"
+      }
+    },
+    "PEUGEOT2008": {
+      "model": "Peugeot 2008",
+      "status": "verified",
+      "photo": {
+        "file": "f8516dd7dd550e9ab4c2.jpg",
+        "title": "2023 Peugeot 2008 in Vertigo Blue, front left, 06-08-2025",
+        "modelTitle": "Peugeot 2008",
+        "resolvedTitle": "Peugeot 2008",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Peugeot_2008_in_Vertigo_Blue,_front_left,_06-08-2025.jpg",
+        "author": "Cutlass",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "description": "2023 Peugeot 2008 photographed in Bushmills, Northern Ireland, United Kingdom.",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2023_Peugeot_2008_in_Vertigo_Blue,_front_left,_06-08-2025.jpg"
+      }
+    },
+    "RENAULTESPACE": {
+      "model": "Renault ESPACE",
+      "status": "verified",
+      "photo": {
+        "file": "980c5183b832c03298c1.jpg",
+        "title": "2015-present Renault Espace Front",
+        "modelTitle": "Renault Espace",
+        "resolvedTitle": "Renault Espace",
+        "source": "https://commons.wikimedia.org/wiki/File:2015-present_Renault_Espace_Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2015-present Renault Espace Front Taken in Warwick",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2015-present_Renault_Espace_Front.jpg"
+      }
+    },
+    "BMWSERIEX": {
+      "model": "BMW SERIE X",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "MERCEDESVITO": {
+      "model": "Mercedes VITO",
+      "status": "verified",
+      "photo": {
+        "file": "9e3d23c1c6dfc8c1c3cd.jpg",
+        "title": "MERCEDES-BENZ VITO (W447) China",
+        "modelTitle": "Mercedes-Benz Vito",
+        "resolvedTitle": "Mercedes-Benz Vito",
+        "source": "https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_VITO_(W447)_China.jpg",
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "MERCEDES-BENZ VITO (W447) China",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "MERCEDES-BENZ VITO (W447) China.jpg"
+      }
+    },
+    "FORDFIESTA": {
+      "model": "Ford FIESTA",
+      "status": "verified",
+      "photo": {
+        "file": "c0cdedec54ed77432f9f.jpg",
+        "title": "Ford Fiesta ST-Line (VII, Facelift) – f 30012023",
+        "modelTitle": "Ford Fiesta",
+        "resolvedTitle": "Ford Fiesta",
+        "source": "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_ST-Line_(VII,_Facelift)_%E2%80%93_f_30012023.jpg",
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "description": "Ford Fiesta ST-Line (VII, Facelift)",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Ford_Fiesta_ST-Line_(VII,_Facelift)_–_f_30012023.jpg"
+      }
+    },
+    "RENAULTSYMBIOZ": {
+      "model": "Renault SYMBIOZ",
+      "status": "verified",
+      "photo": {
+        "file": "e739c2f84c7f371ecb1d.jpg",
+        "title": "Renault Symbioz IMG 0676",
+        "modelTitle": "Renault Symbioz",
+        "resolvedTitle": "Renault Symbioz",
+        "source": "https://commons.wikimedia.org/wiki/File:Renault_Symbioz_IMG_0676.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Renault Symbioz in Leinfelden-Echterdingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Renault_Symbioz_IMG_0676.jpg"
+      }
+    },
+    "RENAULTKERAX": {
+      "model": "Renault KERAX",
+      "status": "verified",
+      "photo": {
+        "file": "10cc391a42a5c41165f3.jpg",
+        "title": "Saint-Amant 16 Renault 370 dci 2013",
+        "modelTitle": "Renault Kerax",
+        "resolvedTitle": "Renault Kerax",
+        "source": "https://commons.wikimedia.org/wiki/File:Saint-Amant_16_Renault_370_dci_2013.jpg",
+        "author": "JLPC",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Renault truck 370 dci being transported by train. Montmoreau station, Saint-Amant, Charente, France.",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Saint-Amant_16_Renault_370_dci_2013.jpg"
+      }
+    },
+    "GOURDONVPR350": {
+      "model": "Gourdon VPR350",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "PEUGEOTEXPERT": {
+      "model": "Peugeot EXPERT",
+      "status": "verified",
+      "photo": {
+        "file": "82d7a92867dc7d76c17e.jpg",
+        "title": "Peugeot Expert III 1X7A0318",
+        "modelTitle": "Peugeot Expert",
+        "resolvedTitle": "Peugeot Expert",
+        "source": "https://commons.wikimedia.org/wiki/File:Peugeot_Expert_III_1X7A0318.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Peugeot_Expert_III in Stuttgart-Vaihingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Peugeot Expert III 1X7A0318.jpg"
+      }
+    },
+    "OPELMOVANO": {
+      "model": "Opel MOVANO",
+      "status": "verified",
+      "photo": {
+        "file": "1c0c81ab835d4b8fcffb.jpg",
+        "title": "Opel Movano C 1X7A6249",
+        "modelTitle": "Opel Movano",
+        "resolvedTitle": "Opel Movano",
+        "source": "https://commons.wikimedia.org/wiki/File:Opel_Movano_C_1X7A6249.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Opel_Movano_C in Stuttgart",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Opel Movano C 1X7A6249.jpg"
+      }
+    },
+    "OPELVIVARO": {
+      "model": "Opel VIVARO",
+      "status": "verified",
+      "photo": {
+        "file": "084de281d11bf79ea3be.jpg",
+        "title": "Opel Vivaro Combi Facelift front",
+        "modelTitle": "Opel Vivaro",
+        "resolvedTitle": "Opel Vivaro",
+        "source": "https://commons.wikimedia.org/wiki/File:Opel_Vivaro_Combi_Facelift_front.JPG",
+        "author": "M 93",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Opel Vivaro",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Opel_Vivaro_Combi_Facelift_front.JPG"
+      }
+    },
+    "PEUGEOT5008": {
+      "model": "Peugeot 5008",
+      "status": "verified",
+      "photo": {
+        "file": "ea8e78809a93af646d03.jpg",
+        "title": "Peugeot 5008 C DSC 2949",
+        "modelTitle": "Peugeot 5008",
+        "resolvedTitle": "Peugeot 5008",
+        "source": "https://commons.wikimedia.org/wiki/File:Peugeot_5008_C_DSC_2949.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Peugeot_5008_C in Stuttgart-Vaihingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Peugeot_5008_C_DSC_2949.jpg"
+      }
+    },
+    "VOLVOXC60": {
+      "model": "Volvo XC60",
+      "status": "verified",
+      "photo": {
+        "file": "d1715cb07a4f7b869fa0.jpg",
+        "title": "2018 Volvo XC60 R-Design D5 P-Pulse 2.0 Front",
+        "modelTitle": "Volvo XC60",
+        "resolvedTitle": "Volvo XC60",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Volvo_XC60_R-Design_D5_P-Pulse_2.0_Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2018 Volvo XC60 R-Design D5 P-Pulse 2.0 Front Taken at the British Motor Museum, Gaydon",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2018_Volvo_XC60_R-Design_D5_P-Pulse_2.0_Front.jpg"
+      }
+    },
+    "RENAULTKOLEOS": {
+      "model": "Renault KOLEOS",
+      "status": "verified",
+      "photo": {
+        "file": "908b7444872327824298.jpg",
+        "title": "2018 Renault Koleos Initiale Paris DCi 4X4 2.0 Front",
+        "modelTitle": "Renault Koleos",
+        "resolvedTitle": "Renault Koleos",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Renault_Koleos_Initiale_Paris_DCi_4X4_2.0_Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2018 Renault Koleos Initiale Paris DCi 4X4 2.0 Front Taken in Leamington Spa",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2018_Renault_Koleos_Initiale_Paris_DCi_4X4_2.0_Front.jpg"
+      }
+    },
+    "VOLVOV60II225227": {
+      "model": "Volvo V60 II (225, 227)",
+      "status": "verified",
+      "photo": {
+        "file": "0412225f86175121c36b.jpg",
+        "title": "2018 Volvo V60 Inscription PRO D4 Automatic 2.0",
+        "modelTitle": "Volvo V60",
+        "resolvedTitle": "Volvo V60",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Volvo_V60_Inscription_PRO_D4_Automatic_2.0.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2018 Volvo V60 Inscription PRO D4 Automatic 2.0 Taken in Leamington Spa",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2018_Volvo_V60_Inscription_PRO_D4_Automatic_2.0.jpg"
+      }
+    },
+    "PEUGEOT508SWIIFCFJF4": {
+      "model": "Peugeot 508 SW II (FC_, FJ_, F4_)",
+      "status": "verified",
+      "photo": {
+        "file": "0d98f9d4d3a487a11eaf.jpg",
+        "title": "Peugeot 508 B SW Hybrid 1X7A0363",
+        "modelTitle": "Peugeot 508 SW",
+        "resolvedTitle": "Peugeot 508 SW",
+        "source": "https://commons.wikimedia.org/wiki/File:Peugeot_508_B_SW_Hybrid_1X7A0363.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Peugeot_508_B_SW_Hybrid in Stuttgart-Vaihingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Peugeot 508 B SW Hybrid 1X7A0363.jpg"
+      }
+    },
+    "MERCEDESATEGO": {
+      "model": "Mercedes ATEGO",
+      "status": "verified",
+      "photo": {
+        "file": "4c94176189427e4c03d7.jpg",
+        "title": "Mercedes Benz Atego 1624 2012 (15054808361)",
+        "modelTitle": "Mercedes-Benz Atego",
+        "resolvedTitle": "Mercedes-Benz Atego",
+        "source": "https://commons.wikimedia.org/wiki/File:Mercedes_Benz_Atego_1624_2012_(15054808361).jpg",
+        "author": "order_242 from Chile",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "description": "Mercedes Benz Atego 1624 2012",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Mercedes_Benz_Atego_1624_2012_(15054808361).jpg"
+      }
+    },
+    "MERCEDES815": {
+      "model": "Mercedes 815",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "VOLVOS80": {
+      "model": "Volvo S80",
+      "status": "verified",
+      "photo": {
+        "file": "4c3acc53a0c73acb5455.jpg",
+        "title": "Volvo S80 D5 Momentum (II, Facelift) – Frontansicht, 26. Oktober 2012, Düsseldorf",
+        "modelTitle": "Volvo S80",
+        "resolvedTitle": "Volvo S80",
+        "source": "https://commons.wikimedia.org/wiki/File:Volvo_S80_D5_Momentum_(II,_Facelift)_%E2%80%93_Frontansicht,_26._Oktober_2012,_D%C3%BCsseldorf.jpg",
+        "author": "M 93",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "description": "Volvo S80 D5 Momentum (II, Facelift)",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Volvo_S80_D5_Momentum_(II,_Facelift)_–_Frontansicht,_26._Oktober_2012,_Düsseldorf.jpg"
+      }
+    },
+    "RENAULTRAFALE": {
+      "model": "Renault RAFALE",
+      "status": "verified",
+      "photo": {
+        "file": "23ec47903ea426f18a07.jpg",
+        "title": "Renault Rafale E-Tech Plug-in Hybrid 300 4x4 Atelier Alpine – f 30032025",
+        "modelTitle": "Renault Rafale",
+        "resolvedTitle": "Renault Rafale",
+        "source": "https://commons.wikimedia.org/wiki/File:Renault_Rafale_E-Tech_Plug-in_Hybrid_300_4x4_Atelier_Alpine_%E2%80%93_f_30032025.jpg",
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "description": "Renault Rafale E-Tech Plug-in Hybrid 300 4x4 Atelier Alpine",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Renault_Rafale_E-Tech_Plug-in_Hybrid_300_4x4_Atelier_Alpine_–_f_30032025.jpg"
+      }
+    },
+    "CITROENJUMPER": {
+      "model": "Citroen JUMPER",
+      "status": "verified",
+      "photo": {
+        "file": "b2f8dcb13273e4cda9cf.jpg",
+        "title": "Citroën Jumper (2014) IMG 0456",
+        "modelTitle": "Citroën Jumper",
+        "resolvedTitle": "Citroën Jumper",
+        "source": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Jumper_(2014)_IMG_0456.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Citroën Jumper (2014) in Stuttgart-Vaihingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Citroën Jumper (2014) IMG 0456.jpg"
+      }
+    },
+    "PEUGEOTBOXER": {
+      "model": "Peugeot BOXER",
+      "status": "verified",
+      "photo": {
+        "file": "505a67f3aa89a6f3b7ff.jpg",
+        "title": "Peugeot Boxer (2014) IMG 1829",
+        "modelTitle": "Peugeot Boxer",
+        "resolvedTitle": "Peugeot Boxer",
+        "source": "https://commons.wikimedia.org/wiki/File:Peugeot_Boxer_(2014)_IMG_1829.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Peugeot Boxer (2014) in Stuttgart-Vaihingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Peugeot Boxer (2014) IMG 1829.jpg"
+      }
+    },
+    "AUDIA3SPORTBACK": {
+      "model": "Audi A3 SPORTBACK",
+      "status": "verified",
+      "photo": {
+        "file": "dbc1530921c7b3c3e340.jpg",
+        "title": "Audi A3 SportBack 2017 (front right side)",
+        "modelTitle": "Audi A3 Sportback",
+        "resolvedTitle": "Audi A3 Sportback",
+        "source": "https://commons.wikimedia.org/wiki/File:Audi_A3_SportBack_2017_(front_right_side).jpg",
+        "author": "Peulle",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Audi A3 SportBack 2.0 TFSI S-line 2017 front/side view.",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Audi A3 SportBack 2017 (front right side).jpg"
+      }
+    },
+    "IVECONONDEFINI": {
+      "model": "Iveco NON DEFINI",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "RENAULT38519": {
+      "model": "Renault 385.19",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "RENAULT38526": {
+      "model": "Renault 385.26",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "RENAULTARKANAETECH": {
+      "model": "Renault ARKANA E-TECH",
+      "status": "verified",
+      "photo": {
+        "file": "291893dab35e1b124e72.jpg",
+        "title": "Renault Arkana (CMF-B) Facelift IMG 9961",
+        "modelTitle": "Renault Arkana",
+        "resolvedTitle": "Renault Arkana",
+        "source": "https://commons.wikimedia.org/wiki/File:Renault_Arkana_(CMF-B)_Facelift_IMG_9961.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Renault Arkana (CMF-B) Facelift at Automobil Messe Bietigheim",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Renault_Arkana_(CMF-B)_Facelift_IMG_9961.jpg"
+      }
+    },
+    "IVECO35C14": {
+      "model": "Iveco 35C14",
+      "status": "verified",
+      "photo": {
+        "file": "34b2f9b409c6622730e6.jpg",
+        "title": "2014 Iveco Daily 35 S13 MWB 2.3",
+        "modelTitle": "Iveco Daily",
+        "resolvedTitle": "Iveco Daily",
+        "source": "https://commons.wikimedia.org/wiki/File:2014_Iveco_Daily_35_S13_MWB_2.3.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2014 Iveco Daily 35 S13 MWB 2.3 Taken in Stratford-upon-Avon",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2014_Iveco_Daily_35_S13_MWB_2.3.jpg"
+      }
+    },
+    "CITROENJUMPYIIIFOURGON": {
+      "model": "Citroen JUMPY III Fourgon",
+      "status": "verified",
+      "photo": {
+        "file": "6f6a0b476a1b9fd30515.jpg",
+        "title": "2016 Citroen Dispatch 1000 BlueHDi X S 1.6 Front",
+        "modelTitle": "Citroën Jumpy",
+        "resolvedTitle": "Citroën Jumpy",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Citroen_Dispatch_1000_BlueHDi_X_S_1.6_Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2016 Citroen Dispatch 1000 BlueHDi X S 1.6 Front Taken in Leamington Spa",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2016_Citroen_Dispatch_1000_BlueHDi_X_S_1.6_Front.jpg"
+      }
+    },
+    "VOLVOEC40": {
+      "model": "Volvo EC40",
+      "status": "verified",
+      "photo": {
+        "file": "373ce431617f80f0e525.jpg",
+        "title": "Volvo EC40 Crystal White Pearl - front",
+        "modelTitle": "Volvo EC40",
+        "resolvedTitle": "Volvo EC40",
+        "source": "https://commons.wikimedia.org/wiki/File:Volvo_EC40_Crystal_White_Pearl_-_front.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Crystal White Pearl Volvo EC40 at Bonifacio High Street Globe Under The Bridge",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Volvo EC40 Crystal White Pearl - front.jpg"
+      }
+    },
+    "AUDIQ3ETRON": {
+      "model": "Audi Q3 E-TRON",
+      "status": "verified",
+      "photo": {
+        "file": "566344bef4752472132c.jpg",
+        "title": "Audi Q3 F3 DSC 7494",
+        "modelTitle": "Audi Q3",
+        "resolvedTitle": "Audi Q3",
+        "source": "https://commons.wikimedia.org/wiki/File:Audi_Q3_F3_DSC_7494.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Audi Q3 F3 in Stuttgart-Vaihingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Audi_Q3_F3_DSC_7494.jpg"
+      }
+    },
+    "DSDS7CROSSBACK": {
+      "model": "DS DS 7 CROSSBACK",
+      "status": "verified",
+      "photo": {
+        "file": "ef7dca0871c91e71b8cf.jpg",
+        "title": "2018 DS 7 Crossback Ultra Prestige PTC 1.6 Front",
+        "modelTitle": "DS 7 Crossback",
+        "resolvedTitle": "DS 7 (crossover)",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_DS_7_Crossback_Ultra_Prestige_PTC_1.6_Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2018 DS 7 Crossback Ultra Prestige PTC 1.6 Front Taken in Warwick",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2018_DS_7_Crossback_Ultra_Prestige_PTC_1.6_Front.jpg"
+      }
+    },
+    "VOLVOXC70": {
+      "model": "Volvo XC70",
+      "status": "verified",
+      "photo": {
+        "file": "234dd4a04af1533f2de9.jpg",
+        "title": "Volvo XC70 D5 AWD",
+        "modelTitle": "Volvo XC70",
+        "resolvedTitle": "Volvo XC70",
+        "source": "https://commons.wikimedia.org/wiki/File:Volvo_XC70_D5_AWD.JPG",
+        "author": "Thomas doerfer",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "description": "Volvo XC70",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Volvo XC70 D5 AWD.JPG"
+      }
+    },
+    "VOLVOV60T8TWINENGINE": {
+      "model": "Volvo V60 T8 TWIN ENGINE",
+      "status": "verified",
+      "photo": {
+        "file": "0412225f86175121c36b.jpg",
+        "title": "2018 Volvo V60 Inscription PRO D4 Automatic 2.0",
+        "modelTitle": "Volvo V60",
+        "resolvedTitle": "Volvo V60",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Volvo_V60_Inscription_PRO_D4_Automatic_2.0.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2018 Volvo V60 Inscription PRO D4 Automatic 2.0 Taken in Leamington Spa",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2018_Volvo_V60_Inscription_PRO_D4_Automatic_2.0.jpg"
+      }
+    },
+    "VOLKSWAGENLT28CONFORTFGBAS3P30008": {
+      "model": "Volkswagen LT 28 CONFORT FG BAS 3P 3000 8",
+      "status": "verified",
+      "photo": {
+        "file": "7e1e64f7354aa762e94c.jpg",
+        "title": "VW LT28 front 20080103",
+        "modelTitle": "Volkswagen LT",
+        "resolvedTitle": "Volkswagen LT",
+        "source": "https://commons.wikimedia.org/wiki/File:VW_LT28_front_20080103.jpg",
+        "author": "Rudolf Stricker",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "description": "VW LT 28",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "VW_LT28_front_20080103.jpg"
+      }
+    },
+    "HYUNDAITUCSON": {
+      "model": "Hyundai TUCSON",
+      "status": "verified",
+      "photo": {
+        "file": "528bcc7bbb3ba9fa0de4.jpg",
+        "title": "2022 Hyundai Tucson Preferred, Front Right, 05-24-2021",
+        "modelTitle": "Hyundai Tucson",
+        "resolvedTitle": "Hyundai Tucson",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Tucson_Preferred,_Front_Right,_05-24-2021.jpg",
+        "author": "SsmIntrigue",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2022 Hyundai Tucson Preferred photographed in Sault Ste. Marie, Ontario, Canada",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2022_Hyundai_Tucson_Preferred,_Front_Right,_05-24-2021.jpg"
+      }
+    },
+    "TOYOTAYARIS": {
+      "model": "Toyota YARIS",
+      "status": "verified",
+      "photo": {
+        "file": "94422e72e8d8babdbde1.jpg",
+        "title": "2020 Toyota Yaris Design HEV CVT 1.5 Front",
+        "modelTitle": "Toyota Yaris",
+        "resolvedTitle": "Toyota Yaris",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Toyota_Yaris_Design_HEV_CVT_1.5_Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2020 Toyota Yaris Design HEV CVT 1.5 Front Taken in Stratford-upon-Avon",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "2020_Toyota_Yaris_Design_HEV_CVT_1.5_Front.jpg"
+      }
+    },
+    "YAMAHAYN50E": {
+      "model": "Yamaha YN50E",
+      "status": "verified",
+      "photo": {
+        "file": "a9ef10f941a622640b54.jpg",
+        "title": "Neos facelift frontansicht",
+        "modelTitle": "Yamaha Neo's",
+        "resolvedTitle": "Yamaha Neo's",
+        "source": "https://commons.wikimedia.org/wiki/File:Neos_facelift_frontansicht.jpg",
+        "author": "Markus Zinnecker",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "description": "Yamaha Neo’s 50 Frontansicht Facelift Neptune Blue",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Neos facelift frontansicht.jpg"
+      }
+    },
+    "POLARISTRAILB500": {
+      "model": "Polaris TRAILB500",
+      "status": "model_unclear",
+      "reason": "Modèle à préciser ou illustration fiable non trouvée."
+    },
+    "AUDIQ3SPORTBACK": {
+      "model": "Audi Q3 SPORTBACK",
+      "status": "verified",
+      "photo": {
+        "file": "442863b29d275dd2c170.jpg",
+        "title": "Audi Q3 Sportback IMG 3505",
+        "modelTitle": "Audi Q3 Sportback",
+        "resolvedTitle": "Audi Q3 Sportback",
+        "source": "https://commons.wikimedia.org/wiki/File:Audi_Q3_Sportback_IMG_3505.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Audi Q3 Sportback in Böblingen",
+        "retrievedAt": "2026-10-02",
+        "changes": "Vignette redimensionnée par Wikimedia ; photo non retouchée.",
+        "filenameOriginal": "Audi Q3 Sportback IMG 3505.jpg"
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+/* Signature DPA · Dron, Poisson, Alto (couleurs relevées sur le logo DPA fourni le 15/12/2026) */
+:root{--dpa-b:#005CAA;--dpa-g:#A3C313;--dpa-c:#009CBB;--pv-red:#D64545;--pv-red-bg:#FDECEC;--pv-red-ink:#9B2323;--pv-green:#A3C313;--pv-green-bg:#F1F7DC;--pv-green-ink:#3D5700;
+ --sig:linear-gradient(90deg,var(--dpa-b) 0 33.34%,var(--dpa-g) 33.34% 66.67%,var(--dpa-c) 66.67% 100%)}
+/* Logo DPA en tête du menu */
+.brand.brand-dpa{border:0!important;padding:14px 12px 10px!important;margin:0 2px 18px!important}
+.brand-dpa{display:block;background:#fff;border-radius:10px;padding:14px 14px 10px;margin:0 2px 18px;text-decoration:none;position:relative;overflow:hidden}
+.brand-dpa::after{content:'';position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--sig)}
+.brand-dpa .dpa-logo{display:block;width:100%;max-width:170px;height:auto;margin:0 auto}
+.brand-dpa small{display:block;text-align:center;margin:8px 0 4px;font-size:9px;letter-spacing:.6px;text-transform:uppercase;white-space:nowrap;color:var(--dpa-b);font-weight:600}
+/* Logo DRON à côté de la rubrique BVM */
+.nav-link:has(.nav-brand) span{white-space:nowrap}
+.nav-brand{height:10px;width:auto;margin-left:auto;opacity:.95;flex-shrink:0}
+.nav-link.active .nav-brand{opacity:1}
+/* Compteur rouge des PV à désigner dans le menu */
+.nav-count.nav-alert{background:var(--pv-red)!important;color:#fff!important;font-weight:700}
+/* Menu actif : repère vert DPA */
+.sidebar .nav-link[aria-current=page]{box-shadow:inset 4px 0 var(--dpa-g)!important}
+.sidebar .local-dot{background:var(--dpa-g)!important}
+/* Signature tricolore : bandeau haut, titres, pied de page */
+.topbar{background-image:var(--sig);background-size:100% 3px;background-repeat:no-repeat;background-position:bottom}
+.page-title h1::after,.pro-header h1::after,.info-head h1::after{content:'';display:block;width:56px;height:4px;margin-top:12px;border-radius:2px;background:var(--sig)}
+footer .sig-bar{display:inline-flex;gap:3px;margin-right:10px;vertical-align:middle}footer .sig-bar i{display:block;width:14px;height:4px;border-radius:2px;background:var(--dpa-b)}footer .sig-bar i:nth-child(2){background:var(--dpa-g)}footer .sig-bar i:nth-child(3){background:var(--dpa-c)}
+/* Chiffres clés aux trois couleurs du groupe */
+.info-kpi:nth-child(1),.pro-summary>div:nth-child(3n+1){border-top:3px solid var(--dpa-b)!important}
+.info-kpi:nth-child(2),.pro-summary>div:nth-child(3n+2){border-top:3px solid var(--dpa-c)!important}
+.pro-summary>div:nth-child(3n+3),.info-kpi:nth-child(4){border-top:3px solid var(--dpa-g)!important}
+.info-kpi.pv-todo{border-top-color:var(--pv-red)!important;background:var(--pv-red-bg)}.info-kpi.pv-todo strong{color:var(--pv-red-ink)!important}
+.info-kpi.pv-done{border-top-color:var(--pv-green)!important}
+/* PV : rouge clair à désigner, vert traités */
+.pv-pill{display:inline-block;padding:3px 9px;border-radius:12px;font-size:11px;font-weight:600;line-height:1.4;white-space:nowrap}
+.pv-pill::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.pv-pill.pv-todo{background:var(--pv-red-bg);color:var(--pv-red-ink)}.pv-pill.pv-todo::before{background:var(--pv-red)}
+.pv-pill.pv-progress{background:#DCEAF4;color:#003E6F}.pv-pill.pv-progress::before{background:var(--dpa-c)}
+.pv-pill.pv-done{background:var(--pv-green-bg);color:var(--pv-green-ink)}.pv-pill.pv-done::before{background:var(--pv-green)}
+tr.pv-row.pv-todo td{background:#FFF8F8}tr.pv-row.pv-todo td:first-child{box-shadow:inset 4px 0 0 var(--pv-red)}
+tr.pv-row.pv-done td{background:#FAFCF2}tr.pv-row.pv-done td:first-child{box-shadow:inset 4px 0 0 var(--pv-green)}
+tr.pv-row.pv-progress td:first-child{box-shadow:inset 4px 0 0 var(--dpa-c)}
+.pv-due{display:inline-block;padding:2px 7px;border-radius:4px;font-weight:600}
+.pv-due.over{background:var(--pv-red);color:#fff}.pv-due.soon{background:var(--pv-red-bg);color:var(--pv-red-ink)}
+.pv-legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.tab-count{display:inline-block;min-width:20px;padding:0 6px;margin-left:4px;border-radius:10px;background:#DCEAF4;color:#003E6F;font-size:11px;line-height:18px;text-align:center}
+.btn.primary .tab-count{background:#fff}
+/* Écran de connexion */
+.auth-identity.auth-official{background:#fff!important;border:1px solid #E9ECEF;position:relative;overflow:hidden;text-align:center}
+.auth-identity.auth-official::after{content:'';position:absolute;left:0;right:0;bottom:0;height:5px;background:var(--sig)}
+.auth-identity .dpa-logo{display:block;width:190px;max-width:100%;height:auto;margin:0 auto}
+.auth-identity.auth-official span{color:var(--dpa-b)!important;font-weight:600}
+/* Confort : liens et survols */
+a:not(.btn):not(.nav-link):hover{color:var(--dpa-c)}
+.info-list a:hover{box-shadow:inset 3px 0 0 var(--dpa-c)}
+@media (prefers-reduced-motion:no-preference){.info-kpi,.tco-cell,.info-list a{transition:background-color .15s,box-shadow .15s}}
+
+/* Écran de connexion : signature tricolore à la place du filet jaune */
+.auth-wrap{border-top:0!important;position:relative}
+.auth-wrap::before{content:'';position:absolute;left:0;right:0;top:0;height:4px;background:var(--sig);border-radius:4px 4px 0 0}

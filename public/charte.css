@@ -1,0 +1,32 @@
+/* Mise en conformité charte DPA x DRON · audit du 15/12/2026 (palette de travail uniquement) */
+:root{--c-blue:#005A9C;--c-deep:#003E6F;--c-light:#DCEAF4;--c-yellow:#F4C300;--c-yellow-l:#FFF3C4;--c-green:#72A942;--c-green-l:#E8F1DF;--c-ink:#222222;--c-muted:#555555;--c-grey:#A6A6A6;--c-line:#E9ECEF;--c-bg:#F6F7F8}
+/* Boutons secondaires : bordure Bleu DRON (contraste suffisant, couleur de la palette) */
+.btn:not(.primary),a.btn:not(.primary){border-color:var(--c-blue)!important}
+.btn.danger{border-color:var(--c-ink)!important;color:var(--c-ink)!important;background:#fff!important}
+/* Champs de saisie et recherche : filet gris moyen, focus Bleu DRON */
+input,select,textarea,.info-search,.tools-search,.milo-toggle{border-color:var(--c-grey)!important}
+input:focus,select:focus,textarea:focus{border-color:var(--c-blue)!important}
+/* Alertes et états : la palette ne comporte pas de rouge ; l'alerte passe par le jaune DRON */
+.badge.red,.badge.orange{background:var(--c-yellow-l)!important;color:var(--c-ink)!important;border-left:3px solid var(--c-yellow)!important}
+.badge.red::before,.badge.orange::before{background:var(--c-yellow)!important}
+.badge.green,.badge:not(.red):not(.orange):not(.neutral){color:var(--c-ink)!important}
+.alert-icon.red,.alert-icon.orange{background:var(--c-yellow-l)!important;color:var(--c-deep)!important}
+.alert-icon.red svg,.alert-icon.orange svg{stroke:var(--c-deep)!important}
+.nc,.warn{color:var(--c-ink)!important;font-weight:600;background:var(--c-yellow-l);padding:1px 5px;border-radius:3px}
+.due{color:var(--c-ink)!important}
+strong.nc,.info-kpi strong.nc{background:none;padding:0;color:var(--c-deep)!important}
+/* Bandeaux d’information */
+.demo-banner,.notice,details.notice{background:var(--c-yellow-l)!important;border-color:var(--c-yellow)!important;color:var(--c-ink)!important}
+.notice a,.demo-banner a{color:var(--c-deep)!important}
+/* Textes secondaires */
+small,.help-note,.pill-muted,.subtitle,.antai-table td small{color:var(--c-muted)}
+/* Simulateur : mise en avant verte réservée à l’indicateur positif */
+.tco-cell em{color:var(--c-ink)!important;background:var(--c-green-l)!important}
+/* Tableaux : lignes horizontales fines, pas de filet vertical */
+table td,table th{border-left:0!important;border-right:0!important}
+table tbody td{border-bottom:1px solid var(--c-line)}
+/* Pied de page au format de la charte */
+footer{color:var(--c-grey)!important}
+.demo-banner button{color:var(--c-deep)!important}
+.tool-card>span:last-child{color:var(--c-muted)!important}
+:root{--dpa-success:#222222}

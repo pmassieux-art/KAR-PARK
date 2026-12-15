@@ -1,0 +1,85 @@
+/* Charte DPA × DRON : palette de travail indicative, réappliquée le 26/10/2026.
+   Source : compétence charte-graphique-dpa-dron, references/Charte_graphique_DPA_DRON.md.
+   Logo blanc fourni par l'utilisateur, conservé sans retouche (brand-logo.png).
+   Vert foncé, rouge et brun : dérivés sémantiques pour un texte lisible.
+   La fin d'experience.css applique ces références aux composants récents. */
+:root {
+  --dpa-font:Aptos,Arial,Helvetica,sans-serif;
+  --dpa-heading-font:"Aptos Display",Aptos,Arial,Helvetica,sans-serif;
+  --dpa-radius:6px; --dpa-border:#A6A6A6;
+  --dpa-error:#A32B2B; --dpa-error-light:#FBEAEA; --dpa-warning:#785B00;
+  --dpa-blue:#005A9C; --dpa-deep:#003E6F; --dpa-light:#DCEAF4;
+  --dpa-yellow:#F4C300; --dpa-yellow-light:#FFF3C4;
+  --dpa-green:#72A942; --dpa-green-light:#E8F1DF; --dpa-success:#3F6424;
+  --bg:#F6F7F8; --ink:#222222; --muted:#555555; --line:#E9ECEF;
+  --orange:var(--dpa-yellow); --green:var(--dpa-success);
+  --sidebar:var(--dpa-deep); --white:#FFFFFF;
+}
+body{font-family:Aptos,Arial,Helvetica,sans-serif;line-height:1.45}
+h1,h2,h3{color:var(--dpa-deep);font-family:"Aptos Display",Aptos,Arial,Helvetica,sans-serif;font-weight:700}
+h1{font-size:30px;letter-spacing:-.5px}h2{letter-spacing:0}
+button:focus-visible,a:focus-visible{outline:3px solid var(--dpa-yellow);outline-offset:3px}
+input:focus,select:focus,textarea:focus{border-color:var(--dpa-blue);box-shadow:0 0 0 3px var(--dpa-light)}
+input,select,textarea{border-color:#A6A6A6;color:var(--ink);border-radius:4px}
+input::placeholder{color:#666666}
+.sidebar{color:#FFFFFF}.sidebar nav{scrollbar-color:#8DAEC6 transparent}
+.brand{display:block;margin:0 10px 24px;font-size:24px;line-height:1.1;letter-spacing:.5px;border-left:4px solid var(--dpa-yellow);padding-left:12px}
+.brand strong{display:block;font-size:24px;font-weight:700}.brand small{display:block;font-size:10px;font-weight:400;letter-spacing:1.8px;margin-top:8px;color:var(--dpa-light)}
+.workspace{border-color:#527998;border-radius:4px}.workspace-icon{background:var(--dpa-blue);border-radius:3px;padding:8px;color:white;font-size:11px}
+.workspace small,.side-bottom small,.nav-label{color:var(--dpa-light)}
+.nav-link{color:var(--dpa-light);border-radius:4px;font-size:12px}
+.nav-link:hover,.nav-link.active{background:var(--dpa-blue);color:white}
+.nav-link.active:after{background:var(--dpa-yellow);border-radius:0;width:4px;height:16px}
+.nav-group{color:var(--dpa-light)}.side-bottom{border-color:#527998}.local-dot{background:var(--dpa-green)}
+.topbar{background:#FFFFFF}.breadcrumb,.date-label{color:var(--muted)}.breadcrumb strong{color:var(--dpa-deep)}
+.avatar,.person b{background:var(--dpa-light);color:var(--dpa-deep)}
+.icon-btn,.link-btn{color:var(--dpa-blue)}.icon-btn:hover{background:var(--dpa-light)}
+.eyebrow{color:var(--dpa-blue);font-size:10px;letter-spacing:1.4px}
+.subtitle,.pro-header p,.panel-head p,.help-note,.period-label,.driver-card p,.settings p{color:var(--muted)}
+.btn{color:var(--dpa-deep);border-color:#BBC9D4;border-radius:4px;font-size:12px}
+.btn:hover{background:var(--dpa-light)}
+.btn.primary{background:var(--dpa-blue);border-color:var(--dpa-blue);color:#FFFFFF}
+.btn.primary:hover{background:var(--dpa-deep);border-color:var(--dpa-deep)}
+.btn.orange{background:var(--dpa-yellow);border-color:var(--dpa-yellow);color:var(--ink)}
+.btn.danger{color:#A32B2B;border-color:#DDB4B4}
+.hero{background:var(--dpa-light);border:0;border-left:4px solid var(--dpa-blue);border-radius:4px}
+.hero p,.hero-label{color:var(--dpa-deep)}.hero-label i{background:var(--dpa-yellow);width:7px;height:7px;border-radius:0}
+.hero h2{font-size:24px}.hero .hero-art{opacity:1}
+.stat,.panel,.driver-card,.module-card,.pro-summary>div,.day-column{border-radius:4px;box-shadow:none}
+.stat-head{color:var(--muted)}.stat-icon{background:var(--dpa-light);color:var(--dpa-blue);border-radius:3px}
+.stat-value,.split-summary strong,.pro-summary strong,.module-card strong{color:var(--dpa-blue);font-weight:700}
+.stat-foot,.split-summary span,.pro-summary span{color:var(--muted)}.stat-foot strong{color:var(--dpa-success);font-weight:600}
+.bars{background:none;border-bottom:1px solid var(--line)}.bar,.bar-group:last-child .bar,.legend-dot{background:var(--dpa-blue)}
+.axis,.bar-group span,.chart-foot{color:var(--muted)}.chart-foot{border-color:var(--line)}
+.alert-item{border-color:var(--line)}.alert-icon{background:var(--dpa-yellow-light);color:#785B00;border-radius:4px}
+.alert-icon.red{background:#FBEAEA;color:#A32B2B}.alert-item p{color:var(--muted)}.alert-item .due{color:#785B00}
+th{background:var(--dpa-blue);color:white;font-weight:600;letter-spacing:.5px;font-size:10px;border-color:var(--dpa-blue)}
+td{color:var(--ink);border-color:var(--line);font-size:12px}tbody tr:hover{background:#F6F7F8}
+.vehicle-icon{background:var(--dpa-light);color:var(--dpa-blue);border-radius:4px}
+.vehicle-cell strong{color:var(--dpa-deep);font-size:12px}.vehicle-cell small{color:var(--muted);font-size:11px}
+.badge{background:var(--dpa-green-light);color:var(--dpa-success);font-size:10px}
+.badge.orange{background:var(--dpa-yellow-light);color:#785B00}.badge.red{background:#FBEAEA;color:#A32B2B}.badge.neutral{background:#E9ECEF;color:#555555}
+.table-footer,.pro-footer{background:#F6F7F8;color:var(--muted);border-color:var(--line)}
+.search svg{color:var(--dpa-blue)}.empty,.pro-empty{color:var(--muted)}.empty h3{color:var(--dpa-deep)}.driver-car{color:var(--dpa-deep)}
+.demo-banner,.notice{background:var(--dpa-yellow-light);color:#654F00;border-color:#E2CB70;border-radius:4px}
+.demo-banner button{color:#654F00}.notice.success{background:var(--dpa-green-light);color:var(--dpa-success);border-color:#B6CC9B}
+.notice a{text-decoration:underline}.total-pill{color:var(--dpa-deep);background:var(--dpa-light);border:0}
+.pro-subnav a{color:var(--dpa-deep);border-color:#BBC9D4;border-radius:4px}.pro-subnav a.active{background:var(--dpa-light);color:var(--dpa-deep)}
+.pro-form label,.form-grid label{color:var(--muted);font-size:12px}.pro-list td:first-child{color:var(--dpa-deep)}
+.module-card:hover{border-color:var(--dpa-blue)}.module-card>svg{color:var(--dpa-blue)}.module-card p{color:var(--muted);font-size:12px}
+.ocr-drop{background:var(--dpa-light);border:1px dashed var(--dpa-blue);border-radius:4px}
+.ocr-drop p{color:var(--dpa-deep)}.ocr-progress{color:var(--dpa-success)}
+.document-preview{background:var(--bg);color:var(--ink);border-color:var(--line)}
+.day-column h3{color:var(--dpa-deep)}.planning-event{background:var(--dpa-light);border-color:var(--dpa-blue);color:var(--dpa-deep);border-radius:3px}
+.check-label{background:var(--bg)}input[type=checkbox]{accent-color:var(--dpa-blue)}
+.nc,.pro-error,#form-error,.auth-wrap #auth-error{color:#A32B2B}.pill-muted{color:var(--muted)}
+dialog{border-color:#BBC9D4;border-radius:6px;box-shadow:none}dialog::backdrop{background:#003E6F80;backdrop-filter:none}
+#toast{background:var(--dpa-deep);box-shadow:none;border-radius:4px}
+footer{color:#555555;font-size:10px;letter-spacing:.3px}
+.auth-mode main{background:var(--bg);border-top:7px solid var(--dpa-blue)}
+.auth-wrap{border:1px solid var(--line);border-top:4px solid var(--dpa-yellow);border-radius:4px;box-shadow:none;padding:40px}
+.auth-wrap label{color:var(--muted)}.auth-wrap h1{font-size:30px}
+.auth-identity{color:var(--dpa-deep);margin-bottom:28px;line-height:1.2}.auth-identity strong{font-size:24px;letter-spacing:.5px;display:block}.auth-identity span{display:block;margin-top:7px;font-size:11px;letter-spacing:2px}
+@media(max-width:1150px){.brand{margin-left:3px;padding-left:9px}.brand strong{font-size:21px}}
+@media(max-width:880px){.brand{margin:0 0 24px;padding:7px 0;border-left:0;border-bottom:3px solid var(--dpa-yellow);text-align:center}.brand strong{font-size:12px;letter-spacing:0}.brand small{font-size:8px;letter-spacing:1px}.brand .brand-entity{display:none}.shell{min-width:0}.pro-header .actions{min-width:0}}
+@media(max-width:560px){h1,.auth-wrap h1{font-size:26px}.auth-wrap{padding:28px 22px}.hero h2{font-size:22px}.brand strong{font-size:11px}.brand small{font-size:7px}.pro-subnav a{padding:8px;font-size:10px}.pro-header{min-width:0}.pro-header h1{overflow-wrap:anywhere}.pro-tools{min-width:0}footer{font-size:8px}}

@@ -1,0 +1,70 @@
+/* Refonte « consultation » · 15/12/2026 · charte DPA x DRON (palette de travail) */
+:root{--r-blue:#005A9C;--r-deep:#003E6F;--r-light:#DCEAF4;--r-yellow:#F4C300;--r-yellow-l:#FFF3C4;--r-ink:#222;--r-muted:#555;--r-line:#E9ECEF;--r-bg:#F6F7F8}
+/* Accueil orienté information */
+.info-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin:6px 0 22px}
+.info-head h1{font-size:30px;line-height:1.2;color:var(--r-deep);margin:8px 0 0;max-width:760px}
+.info-head .eyebrow{text-transform:uppercase}
+.info-search{display:flex;align-items:center;gap:14px;width:100%;padding:18px 22px;margin:0 0 22px;background:#fff;border:1px solid #cfd8e0;border-radius:10px;font:inherit;font-size:15px;color:var(--r-muted);cursor:text;text-align:left;transition:border-color .15s}
+.info-search:hover,.info-search:focus-visible{border-color:var(--r-blue)}
+.info-search svg{width:20px;height:20px;color:var(--r-blue);flex-shrink:0}.info-search span{flex:1}
+.info-search kbd{font:inherit;font-size:11px;padding:3px 8px;border:1px solid var(--r-line);border-radius:5px;background:var(--r-bg);color:var(--r-muted)}
+.info-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0 0 22px}
+.info-kpi{display:flex;flex-direction:column;gap:6px;padding:18px 20px;background:#fff;border:1px solid var(--r-line);border-top:3px solid var(--r-blue);border-radius:8px;text-align:left;font:inherit;color:var(--r-ink);cursor:pointer}
+.info-kpi span{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--r-muted)}
+.info-kpi strong{font-size:34px;line-height:1;color:var(--r-blue)}
+.info-kpi small{font-size:11px;color:var(--r-muted)}
+.info-kpi.alert{border-top-color:var(--r-yellow)}.info-kpi.alert strong{color:var(--r-deep)}
+.info-kpi:hover,.info-kpi:focus-visible{border-color:var(--r-blue)}
+.info-columns{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;align-items:start}
+.info-panel{background:#fff;border:1px solid var(--r-line);border-radius:8px;overflow:hidden}
+.info-panel-head{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--r-line)}
+.info-panel-head h2{font-size:16px;margin:0;color:var(--r-deep)}
+.info-list{list-style:none;margin:0;padding:0}
+.info-list li+li{border-top:1px solid var(--r-line)}
+.info-list a{display:flex;align-items:center;gap:14px;padding:12px 20px;color:var(--r-ink);text-decoration:none}
+.info-list a:hover,.info-list a:focus-visible{background:var(--r-bg)}
+.info-list b{display:block;font-size:13px;font-weight:600}.info-list small{display:block;font-size:11px;color:var(--r-muted);margin-top:2px}
+.info-list a>span:nth-last-child(1){margin-left:auto;color:var(--r-blue);font-size:18px}
+.info-date{flex-shrink:0;width:78px;font-size:11px;font-weight:600;color:var(--r-deep);background:var(--r-light);border-radius:4px;padding:4px 6px;text-align:center}
+.info-sections svg{width:18px;height:18px;color:var(--r-blue);flex-shrink:0}
+.info-count{margin-left:auto;font-size:13px;font-weight:600;color:var(--r-deep)}
+.info-sections a>span:nth-last-child(1){margin-left:10px}
+.info-empty{padding:22px 20px;color:var(--r-muted);font-size:13px;margin:0}
+/* Listes plus denses : environ deux fois plus de lignes visibles */
+.table-wrap{max-height:none}
+.table-wrap thead th{position:sticky;top:0;z-index:2}
+table td,table th{padding-top:9px!important;padding-bottom:9px!important}
+.vehicle-photo{width:72px;height:54px}.vehicle-photo img{width:70px;height:40px}.vehicle-photo.missing svg{width:22px;height:22px;margin-top:4px}.vehicle-photo.missing{gap:2px}
+.vehicle-cell{gap:12px}
+.pro-list td{font-size:12px}
+.antai-actions{gap:5px}.antai-actions .btn{padding:6px 9px;font-size:11px}
+/* Messages longs repliables */
+details.notice{cursor:default}details.notice>summary{cursor:pointer;list-style:none}details.notice>summary::-webkit-details-marker{display:none}
+details.notice>summary::after{content:' · Afficher le détail';color:var(--r-blue);text-decoration:underline;font-weight:400}
+details.notice[open]>summary::after{content:' · Masquer'}
+details.notice>div{margin-top:8px}
+/* Accessibilité */
+:focus-visible{outline:2px solid var(--r-blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media (max-width:900px){.info-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.info-columns{grid-template-columns:1fr}.info-head{flex-direction:column;align-items:flex-start}.info-head h1{font-size:24px}}
+@media (max-width:600px){.info-search kbd{display:none}.info-search{font-size:13px;padding:15px 16px}.info-kpi strong{font-size:28px}.info-kpi{padding:14px}}
+td>.btn+.row-actions{display:inline-flex;margin-left:6px;vertical-align:middle}
+tbody td:last-child{white-space:nowrap}
+/* Simulateur fiscal & TCO */
+.tco-common{padding:16px 20px;margin-bottom:16px}
+.tco-common-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.tco-common-grid label{display:flex;flex-direction:column;gap:6px;font-size:11px;color:var(--r-muted)}
+.tco-grid{min-width:720px}.tco-grid td,.tco-grid th{vertical-align:middle}
+.tco-grid td:first-child{font-size:12px;color:var(--r-muted);min-width:220px;white-space:normal}
+.tco-grid input,.tco-grid select{width:100%;min-width:130px;padding:7px 9px;font-size:13px}
+.tco-group td{background:var(--r-light)!important;color:var(--r-deep)!important;font-weight:700;font-size:11px!important;text-transform:uppercase;letter-spacing:.6px}
+.tco-head-actions{display:block;margin-top:6px}.tco-head-actions .btn{padding:3px 7px;font-size:10px;background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.tco-results td{vertical-align:top}
+.tco-cell{display:block;width:100%;text-align:left;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer}
+.tco-cell strong{display:block;font-size:17px;color:var(--r-deep)}.tco-cell small{display:block;font-size:11px;color:var(--r-muted);margin:3px 0 6px}
+.tco-bar{display:block;height:6px;border-radius:3px;background:var(--r-blue);opacity:.35}
+.tco-best .tco-bar{background:#72A942;opacity:1}.tco-cell em{display:inline-block;margin-top:6px;font-style:normal;font-size:10px;font-weight:700;color:#3f6b1f;background:#E8F1DF;padding:2px 7px;border-radius:4px}
+.tco-detail{margin-top:16px}.tco-detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:0 20px 20px;font-size:13px}
+.tco-detail-grid td.num,.num{text-align:right;white-space:nowrap}.tco-sub td{border-top:2px solid var(--r-line)}
+.tco-detail-grid h3{font-size:14px;color:var(--r-deep);margin:0 0 8px}.tco-detail-grid ul{padding-left:18px;line-height:1.6}
+@media(max-width:900px){.tco-detail-grid{grid-template-columns:1fr}}

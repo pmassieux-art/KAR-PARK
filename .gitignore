@@ -1,0 +1,16 @@
+# Données réelles et personnelles : jamais dans le dépôt
+data/
+backups/
+IMPORT-BVM-*.json
+IMPORT-BVM-RAPPORT-*.json
+*.sqlite
+*.sqlite-*
+*.db
+.env
+.env.*
+# Dépendances et outils
+node_modules/
+.vercel/
+*.log
+*.tmp
+IMPORT-*.json
