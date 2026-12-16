@@ -16,7 +16,7 @@ const dir = process.env.FLEET_DATA_DIR || (process.env.VERCEL ? '/tmp/kar-park' 
 const pgMode = !!process.env.DATABASE_URL;
 const port = Number(process.env.PORT || 4317);
 const host = process.env.HOST || '127.0.0.1';
-const origin = process.env.PUBLIC_ORIGIN || `http://127.0.0.1:${port}`;
+const origin = process.env.PUBLIC_ORIGIN || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? 'https://'+process.env.VERCEL_PROJECT_PRODUCTION_URL : `http://127.0.0.1:${port}`);
 const empty = () => ({revision:0,schemaVersion:2, demo:false, vehicles:[], drivers:[], maintenance:[], expenses:[], incidents:[],...Object.fromEntries(EXTRA_COLLECTIONS.map(k=>[k,[]]))});
 await mkdir(dir,{recursive:true});
 // Base : PostgreSQL (Supabase) si DATABASE_URL est défini, sinon SQLite locale.
