@@ -15,10 +15,19 @@ function config(raw){
  if(/^\[.*\]$/.test(password))password=password.slice(1,-1);
  const direct=host.match(/^db\.([a-z0-9]+)\.supabase\.co$/);
  if(direct){host=process.env.SUPABASE_POOLER_HOST||'aws-1-eu-west-1.pooler.supabase.com';p='6543';user='postgres.'+direct[1];}
+ // Mot de passe saisi à part (variable DATABASE_PASSWORD) : prioritaire, évite les erreurs de recopie dans l'adresse.
+ if(process.env.DATABASE_PASSWORD)password=process.env.DATABASE_PASSWORD;
+ password=password.trim();
  return {user,password,host,port:Number(p||5432),database:database||'postgres'};
 }
 const client=new pg.Client({...config(url),ssl,statement_timeout:55000});
-let ready=client.connect();
+const cfg=config(url);
+let ready=client.connect().catch(e=>{
+ // Diagnostic sans secret : utilisateur, serveur, port et longueur du mot de passe uniquement.
+ e.message+=` | connexion refusée (${e.code||'?'}) : utilisateur ${cfg.user||'?'}, serveur ${cfg.host||'?'}:${cfg.port||'?'}, mot de passe de ${(cfg.password||'').length} caractères${process.env.DATABASE_PASSWORD?' (variable DATABASE_PASSWORD)':''}.`;
+ throw e;
+});
+ready.catch(()=>{});
 client.on('error',()=>{ready=null;});
 port.on('message',async msg=>{
  let reply;
