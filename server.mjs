@@ -119,13 +119,14 @@ export const app=async(req,res)=>{
   if(req.method==='POST'&&['/api/setup','/api/login'].includes(url.pathname)){
    const p=await body(req);
    if(url.pathname==='/api/setup'){
-    if(!setup||!['127.0.0.1','::1','::ffff:127.0.0.1'].includes(req.socket.remoteAddress))return reply(res,403,{error:'Initialisation uniquement sur le serveur local.'});
+    if(!setup||!['127.0.0.1','::1','::ffff:127.0.0.1'].includes(req.socket?.remoteAddress))return reply(res,403,{error:'Initialisation uniquement sur le serveur local.'});
     if(typeof p.name!=='string'||!p.name.trim()||typeof p.email!=='string'||!/^\S+@\S+\.\S+$/.test(p.email))throw Error('Nom et adresse e-mail valides requis.');
     // Recheck after receiving the request body to prevent concurrent first-admin creation.
     if(db.prepare('SELECT COUNT(*) AS n FROM users').get().n) return reply(res,409,{error:'Espace déjà initialisé.'});
     db.prepare('INSERT INTO users(id,name,email,password,role) VALUES (?,?,?,?,?)').run(randomUUID(),p.name.trim(),p.email.trim().toLowerCase(),hashPassword(p.password),'admin');
    }
-   const ip=req.socket.remoteAddress;
+   // Sur Vercel, l'adresse du visiteur est fournie par x-forwarded-for (renseigné par Vercel lui-même).
+   const ip=(process.env.VERCEL?String(req.headers['x-forwarded-for']||'').split(',')[0].trim():'')||req.socket?.remoteAddress||'inconnue';
    const rate=attempts.get(ip)||{count:0,until:Date.now()+900000};
    if(rate.until<Date.now()){rate.count=0;rate.until=Date.now()+900000;}
    if(rate.count>=10)return reply(res,429,{error:'Trop de tentatives. Réessayez dans 15 minutes.'});
