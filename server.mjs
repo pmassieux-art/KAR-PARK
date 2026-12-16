@@ -172,7 +172,12 @@ export const app=async(req,res)=>{
    if(req.method==='GET')return reply(res,200,db.prepare('SELECT * FROM users ORDER BY name').all().map(publicUser));
    if(req.method==='POST'){
     const p=await body(req);
-    if(p.action==='disable'){
+    if(p.action==='reset-password'){
+     // Réinitialisation par un administrateur : mot de passe provisoire, sessions du compte fermées, trace au journal.
+     if(p.id===user.id)throw Error('Pour votre propre compte, utilisez « Modifier mon mot de passe ».');
+     const target=db.prepare('SELECT * FROM users WHERE id=?').get(p.id);if(!target)throw Error('Compte introuvable.');
+     db.prepare('UPDATE users SET password=? WHERE id=?').run(hashPassword(p.password),target.id);db.prepare('DELETE FROM sessions WHERE user_id=?').run(target.id);audit(user,'Réinitialisation du mot de passe du compte '+target.email);
+    }else if(p.action==='disable'){
      if(p.id===user.id)throw Error('Vous ne pouvez pas désactiver votre propre compte.');
      const target=db.prepare('SELECT * FROM users WHERE id=?').get(p.id);if(!target)throw Error('Compte introuvable.');
      pool.assertAccountChange(target.id,target.role,target.company_id,!target.active);
