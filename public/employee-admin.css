@@ -11,3 +11,9 @@
 #ea-root .ea-decision .actions{flex-wrap:nowrap}
 #ea-root .empty-inline{color:#5B6573;padding:10px 0}
 @media (max-width:900px){#ea-root .ea-kpis{grid-template-columns:1fr}}
+
+.space-switch{display:inline-flex;align-items:center;background:#F3F5F8;border:1px solid #C9D1DB;border-radius:99px;padding:3px;margin-right:6px}
+.space-switch a{font-size:.8rem;font-weight:600;padding:6px 12px;border-radius:99px;color:#5B6573;text-decoration:none;white-space:nowrap}
+.space-switch a.active{background:#005A9C;color:#fff}
+.space-switch a:not(.active):hover{color:#005A9C;background:#fff}
+@media (max-width:700px){.space-switch a{padding:5px 8px;font-size:.72rem}}

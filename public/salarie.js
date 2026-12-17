@@ -28,8 +28,12 @@ const TABS=[['vehicle','Mon véhicule','M4 15l2-6h16l2 6v4h-2a2 2 0 0 1-4 0H8a2 
 const svg=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 function render(){
  if(!data)return;
- $('#who').innerHTML=`<button class="es-avatar" data-act="account" title="Mon compte · ${esc(data.user.name)}" aria-label="Mon compte">${esc(data.user.name.split(' ').map(x=>x[0]).slice(0,2).join('').toUpperCase())}</button><button class="es-link" data-act="logout">Quitter</button>`;
- if(!data.driver){$('#tabs').hidden=true;$('#app').innerHTML=`<section class="es-card"><h1>Votre espace n’est pas encore activé</h1><p>Votre compte n’est rattaché à aucune fiche conducteur. Le gestionnaire de flotte doit l’associer à votre fiche dans KAR-PARK (Espace salariés).</p>${['admin','manager','reader'].includes(data.user.role)?'<a class="es-btn" href="/">Revenir à KAR-PARK</a>':''}</section>`;return;}
+ const sw=data.user.role!=='driver'?`<div class="es-switch" role="group" aria-label="Changer d’espace"><a href="/">${data.user.role==='admin'?'Administrateur':data.user.role==='collaborator'?'Pool':'Gestion'}</a><a class="active" href="/espace" aria-current="page">Conducteur</a></div>`:'';
+ $('#who').innerHTML=sw+`<button class="es-avatar" data-act="account" title="Mon compte · ${esc(data.user.name)}" aria-label="Mon compte">${esc(data.user.name.split(' ').map(x=>x[0]).slice(0,2).join('').toUpperCase())}</button><button class="es-link" data-act="logout">Quitter</button>`;
+ if(!data.driver){$('#tabs').hidden=true;
+  if(data.user.role==='admin'){$('#app').innerHTML=`<section class="es-card"><span class="es-eyebrow">ESPACE CONDUCTEUR</span><h1>Choisissez votre fiche conducteur</h1><p>Pour utiliser l’espace conducteur avec votre compte administrateur, rattachez-le à votre fiche conducteur. Vous verrez alors les véhicules affectés à cette fiche.</p><form id="self-link" class="es-form"><label>Ma fiche conducteur<select name="driverId" required><option value="">Chargement…</option></select></label><p class="es-error" role="alert"></p><button class="es-btn primary" type="submit">Rattacher et ouvrir mon espace</button></form><a class="es-btn" href="/">Revenir à l’espace administrateur</a></section>`;
+   api('/api/employees').then(a=>{const free=a.drivers.filter(d=>!d.account);const s=$('#self-link select');if(s)s.innerHTML='<option value="">Choisir…</option>'+free.map(d=>`<option value="${esc(d.id)}" ${d.email&&d.email.toLowerCase()===data.user.email.toLowerCase()?'selected':''}>${esc(d.name)} · ${esc(d.site)}${d.vehicles.length?' · '+d.vehicles.map(v=>esc(v.plate)).join(', '):''}</option>`).join('');}).catch(e=>toast(e.message,false));return;}
+  $('#app').innerHTML=`<section class="es-card"><h1>Votre espace n’est pas encore activé</h1><p>Votre compte n’est rattaché à aucune fiche conducteur. Un administrateur doit l’associer à votre fiche dans KAR-PARK (Espace salariés).</p>${data.user.role!=='driver'?'<a class="es-btn" href="/">Revenir à KAR-PARK</a>':''}</section>`;return;}
  $('#tabs').hidden=false;
  $('#tabs').innerHTML=TABS.map(([id,label,d])=>`<button class="${tab===id?'active':''}" data-tab="${id}" ${tab===id?'aria-current="page"':''}>${svg(d)}<span>${label}</span></button>`).join('');
  const v=vehicle();
@@ -120,6 +124,7 @@ document.addEventListener('submit',async e=>{
   if(f.id==='claim-form'){btn.textContent='Envoi en cours…';const file=await prepareFile(f.querySelector('input[type=file]').files[0]);
    data=await api('/api/me/claims',{vehicleId:vehicle().id,category:fd.get('category'),amount:Number(String(fd.get('amount')).replace(',','.')),date:fd.get('date'),supplier:fd.get('supplier'),liters:fd.get('liters')?Number(fd.get('liters')):null,label:fd.get('label'),file});
    toast('Facture envoyée au gestionnaire de flotte.');render();}
+  if(f.id==='self-link'){await api('/api/employees/link',{userId:data.user.id,driverId:fd.get('driverId')});await load();toast('Espace conducteur activé.');}
   if(f.id==='pwd-form'){await api('/api/password',{current:fd.get('current'),password:fd.get('password')});data=null;renderLogin('Mot de passe modifié : reconnectez-vous.');}
  }catch(x){if(err)err.textContent=x.message;else toast(x.message,false);if(x.status===401&&f.id!=='login-form'&&f.id!=='pwd-form'){data=null;renderLogin('Session expirée : reconnectez-vous.');}}
  finally{busy=false;if(document.body.contains(btn)){btn.disabled=false;if(f.id==='claim-form')btn.textContent='Envoyer la facture';}}

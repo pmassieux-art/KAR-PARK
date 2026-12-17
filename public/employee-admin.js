@@ -62,5 +62,9 @@ export function createEmployeeAdmin(ctx){
    return act('/api/employees/documents',{category:fd.get('category'),scope,vehicleId,file:{filename:file.name,mime:file.type,base64:await fileToBase64(file)}},'Document déposé et visible par le conducteur.');}
   if(kind==='config')return act('/api/employees/config',{kassureUrl:fd.get('kassureUrl')},'Adresse K-assure enregistrée.');
  });
- return {render:shell,afterRender:view=>{if(view==='salaries')load();},pendingCount:()=>data?data.claims.filter(c=>c.status==='À valider').length:0};
+ // Bascule entre l'espace d'administration et l'espace conducteur (comme dans K-assure).
+ function spaceSwitch(){const u=user();const top=$('.top-right');if(!u||!top||u.role==='driver')return;if(top.querySelector('.space-switch'))return;
+  const el=document.createElement('div');el.className='space-switch';el.setAttribute('role','group');el.setAttribute('aria-label','Changer d’espace');
+  el.innerHTML=`<a class="active" href="/" aria-current="page">${u.role==='admin'?'Administrateur':'Gestion'}</a><a href="/espace" title="Mon véhicule, mes documents, mes factures">Conducteur</a>`;top.prepend(el);}
+ return {render:shell,afterRender:view=>{spaceSwitch();if(view==='salaries')load();},pendingCount:()=>data?data.claims.filter(c=>c.status==='À valider').length:0};
 }

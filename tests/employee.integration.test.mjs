@@ -91,6 +91,15 @@ test('Espace salarié : comptes, documents, kilométrage, factures validées par
   assert.equal((await request('/api/employees/config',{kassureUrl:'http://non-securise'},admin)).status,400);
   await request('/api/employees/config',{kassureUrl:'https://k-assure.vercel.app/declarer'},admin);
   me=(await request('/api/me',undefined,alice)).data;assert.match(me.vehicles[0].kassure,/^https:\/\/k-assure\.vercel\.app\/declarer\?/);
+  // Bascule administrateur ↔ conducteur : l'administrateur rattache son compte à sa propre fiche
+  assert.equal((await request('/api/me',undefined,admin)).data.driver,null);
+  state=(await request('/api/state',undefined,admin)).data;state.drivers.push({id:'d3',name:'Admin Conducteur',site:'Pantin',email:'admin@example.test'});state.vehicles.push({id:'v3',plate:'CC-333-CC',model:'Megane',site:'Pantin',energy:'Hybride',km:100,status:'En service',driverId:'d3',controlDate:''});
+  assert.equal((await request('/api/state',state,admin)).status,200);
+  const adminId=(await request('/api/session',undefined,admin)).data.user.id;
+  assert.equal((await request('/api/employees/link',{userId:adminId,driverId:'d3'},admin)).status,200);
+  me=(await request('/api/me',undefined,admin)).data;assert.deepEqual(me.vehicles.map(v=>v.plate),['CC-333-CC']);
+  assert.equal((await request('/api/state',undefined,admin)).status,200,'l’administrateur garde son espace de gestion');
+  assert.equal((await request('/api/employees/link',{userId:adminId,driverId:'d3'},alice)).status,403);
   // Page de l'espace salarié servie
   const page=await request('/espace');assert.equal(page.status,200);assert.match(page.data.toString(),/Mon espace salarié/);
  }finally{if(child&&child.exitCode===null)await new Promise(ok=>{child.once('exit',ok);child.kill();});await rm(dataDir,{recursive:true,force:true});}
