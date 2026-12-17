@@ -1,0 +1,13 @@
+/* Écran « Espace salariés » (gestion) */
+#ea-root .ea-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:6px 0 16px}
+#ea-root .ea-kpis .panel{display:flex;flex-direction:column;gap:4px;padding:16px 18px;margin:0}
+#ea-root .ea-kpis small{color:#5B6573;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em}
+#ea-root .ea-kpis strong{font-size:1.9rem;color:#005CAA;line-height:1.1}
+#ea-root .ea-kpis span{color:#5B6573;font-size:.85rem}
+#ea-root>section.panel{padding:18px 20px;margin-bottom:16px}
+#ea-root .ea-inline{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 14px;margin:10px 0 14px}
+#ea-root .ea-inline label{display:flex;flex-direction:column;gap:4px;font-size:.8rem;color:#5B6573;min-width:170px}
+#ea-root .ea-decision{display:grid;gap:6px;min-width:230px}
+#ea-root .ea-decision .actions{flex-wrap:nowrap}
+#ea-root .empty-inline{color:#5B6573;padding:10px 0}
+@media (max-width:900px){#ea-root .ea-kpis{grid-template-columns:1fr}}

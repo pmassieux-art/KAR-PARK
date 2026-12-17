@@ -38,6 +38,25 @@ Les originaux sont conservés dans la base centrale avec empreinte anti-doublon.
 
 La confiance OCR n’est pas une garantie d’exactitude. Recette navigateur réussie sur une facture PNG fictive : date, référence, fournisseur et 120 € TTC reconnus, puis dépense créée après confirmation. PDF texte, PDF scanné et facture Fontana vérifiés dans le navigateur ; les champs restent à relire.
 
+## Espace salarié (17 décembre 2026)
+
+Adresse : **/espace** (ex. https://kar-park.vercel.app/espace), pensée pour le téléphone. Chaque conducteur y retrouve :
+
+- **Mon véhicule** : immatriculation, modèle, agence, kilométrage, contrôle technique (alerte à 30 jours), prochain entretien, fin de contrat, assurance.
+- **Documents** : scan de la carte grise et attestation d'assurance déposés par le gestionnaire, plus le résumé des champs connus de la carte grise (A, B, D, E, P.3, V.7).
+- **Kilométrage** : relevé daté, refusé s'il est inférieur au dernier compteur ou dans le futur ; il alimente les relevés kilométriques (source « Conducteur »).
+- **Factures** : carburant, recharge, péage, parking, lavage, entretien, autre ; photo (réduite avant envoi) ou PDF obligatoire. Statut À valider, Validée ou Refusée (avec motif).
+- **Sinistre** : bouton vers **K-assure** avec un lien pré-rempli (paramètres `immatriculation, vehicule, parc, vin, agence, conducteur, email, telephone, matricule, assureur, contrat, date, source=kar-park`). K-assure doit lire ces paramètres pour préremplir sa déclaration.
+
+Gestion : menu **Espace salariés** (rubrique « À suivre »).
+
+- **Accès des conducteurs** (administrateur) : création d'un compte « Salarié conducteur » rattaché à la fiche conducteur, avec mot de passe provisoire, ou rattachement d'un compte existant. Un compte salarié ne voit que les véhicules affectés à sa fiche ; toute autre API lui est refusée côté serveur.
+- **Factures de charge** (gestionnaire) : contrôle du justificatif, correction possible de la nature et du montant, puis validation (crée la dépense TTC sur le véhicule avec le justificatif) ou refus motivé. Ces justificatifs ne sont pas validables depuis Documents & scan (pas de double dépense).
+- **Documents conducteurs** : dépôt par véhicule ou pour toute la flotte (attestation flotte), retrait ou nouveau partage.
+- **K-assure** (administrateur) : adresse de déclaration, par défaut https://k-assure.vercel.app/.
+
+Base : colonne `users.driver_id`, tables `employee_claims` et `employee_config` (migration Supabase « espace_salarie » appliquée le 17/12/2026, voir `schema-postgres.sql`). Code : `employee-server.mjs`, `public/salarie.*`, `public/employee-admin.*`. Tests : `tests/employee.integration.test.mjs`.
+
 ## PV et ANTAI — désignation et paiement (15 décembre 2026)
 
 **L’ANTAI ne publie pas d’API ouverte.** Trois canaux existent : désignation individuelle (10 véhicules ou moins), **Espace gestionnaire de flotte** (entreprises.antai.gouv.fr, plus de 10 véhicules) et **convention ANTAI** d’automatisation (flottes de plus de 1 000 véhicules). Le paiement ne passe pas non plus par une API publique : amendes.gouv.fr, téléphone ou buraliste agréé.

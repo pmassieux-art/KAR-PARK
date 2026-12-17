@@ -1,6 +1,7 @@
 import http from 'node:http';
 import {createPoolService} from './pool-server.mjs';
 import {createAntaiService} from './antai-server.mjs';
+import {createEmployeeService} from './employee-server.mjs';
 import {designee as antaiDesignee,designationDeadline,paymentSchedule,ANTAI_LINKS} from './public/antai.js';
 import {readFile, mkdir} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
@@ -34,7 +35,7 @@ db.prepare('INSERT OR IGNORE INTO fleet(id,payload) VALUES (1,?)').run(JSON.stri
 const digest=v=>createHash('sha256').update(v).digest('hex');
 function hashPassword(password){if(typeof password!=='string'||password.length<12||password.length>200)throw Error('Le mot de passe doit contenir entre 12 et 200 caractères.');const salt=randomBytes(16).toString('hex');return salt+':'+scryptSync(password,salt,64).toString('hex');}
 function verifyPassword(password,hash){if(typeof password!=='string'||password.length>200)return false;const [salt,key]=hash.split(':');return timingSafeEqual(Buffer.from(key,'hex'),scryptSync(password,salt,64));}
-const publicUser=u=>({id:u.id,name:u.name,email:u.email,role:u.role,active:!!u.active,companyId:u.company_id||''});
+const publicUser=u=>({id:u.id,name:u.name,email:u.email,role:u.role,active:!!u.active,companyId:u.company_id||'',driverId:u.driver_id||''});
 function currentUser(req){const token=req.headers.cookie?.split(';').map(x=>x.trim()).find(x=>x.startsWith('fleet_session='))?.slice(14);if(!token)return null;return db.prepare('SELECT u.* FROM users u JOIN sessions s ON u.id=s.user_id WHERE s.token=? AND s.expires>? AND u.active=1').get(digest(token),Date.now());}
 function audit(user,action,revision=null){db.prepare('INSERT INTO audit(date,user_name,action,revision) VALUES (?,?,?,?)').run(new Date().toISOString(),user.name,action,revision);}
 // Les morceaux sont assemblés en octets avant décodage UTF-8 : un caractère accentué peut être coupé entre deux morceaux.
@@ -102,6 +103,7 @@ async function save(next,user,action){
 function reply(res,status,body){res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'});res.end(JSON.stringify(body));}
 const pool=createPoolService({db,getState:()=>state,setState:next=>{state=next;},validate,audit});
 const antai=createAntaiService({db,dir,getState:()=>state,setState:next=>{state=next;},validate,audit});
+const employee=createEmployeeService({db,getState:()=>state,setState:next=>{state=next;},validate,audit});
 // Avec plusieurs instances (Vercel), on relit la flotte si une autre instance l'a modifiée.
 function refresh(){if(!pgMode)return;const r=db.prepare('SELECT revision FROM fleet WHERE id=1').get();if(r&&r.revision!==state.revision)state={...empty(),...JSON.parse(db.prepare('SELECT payload FROM fleet WHERE id=1').get().payload),schemaVersion:2};}
 export const app=async(req,res)=>{
@@ -139,6 +141,14 @@ export const app=async(req,res)=>{
    audit(found,'Connexion');return reply(res,200,{user:publicUser(found)});
   }
   if(url.pathname.startsWith('/api/')&&!user)return reply(res,401,{error:'Connectez-vous pour accéder à votre flotte.'});
+  // Espace salarié (/api/me) et son administration (/api/employees) ; un compte « Salarié conducteur » n'accède qu'à son espace.
+  const employeeRoute=url.pathname==='/api/me'||url.pathname.startsWith('/api/me/')||url.pathname==='/api/employees'||url.pathname.startsWith('/api/employees/');
+  if(user?.role==='driver'&&url.pathname.startsWith('/api/')&&!employeeRoute&&!['/api/logout','/api/password'].includes(url.pathname))return reply(res,403,{error:'Votre compte donne accès à votre espace salarié uniquement.',redirect:'/espace'});
+  if(employeeRoute){
+   const p=req.method==='POST'?await body(req,4_600_000):null;
+   const run=async()=>{const out=await employee.handle({req,url,user,p,hashPassword,reply:(status,data)=>reply(res,status,data)});if(out?.file){const name=out.file.filename.replace(/[\r\n"\\/]/g,'_');res.writeHead(200,{'Content-Type':out.file.mime,'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Content-Disposition':`inline; filename*=UTF-8''${encodeURIComponent(name)}`,'Content-Security-Policy':"default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; sandbox"});res.end(out.file.bytes);}};
+   if(req.method==='POST'){const op=saving.then(run);saving=op.catch(()=>{});return await op;}return await run();
+  }
   if(url.pathname==='/api/pool'||url.pathname.startsWith('/api/pool/')){
    const p=req.method==='POST'?await body(req,12_000_000):null;
    const run=()=>pool.handle({req,res,url,user,p,reply});
@@ -227,6 +237,7 @@ export const app=async(req,res)=>{
     const op=saving.then(()=>{
      const current=JSON.parse(db.prepare('SELECT metadata FROM documents WHERE id=?').get(doc.id).metadata);
      if(current.status==='Validé')throw Error('Ce document a déjà été validé.');
+     if(current.claimId)throw Error('Justificatif d’une note salarié : il se traite dans Espace salariés.');
      if(p.documentRevision!==current.revision){const e=Error('Document modifié : actualisez avant de relancer la lecture.');e.status=409;throw e;}
      const updated={...current,rawText:p.text,extraction:extractDocument(p.text),confidence:p.confidence,pages:p.pages,revision:current.revision+1,recognizedAt:new Date().toISOString(),recognizedBy:user.name};
      db.exec('BEGIN IMMEDIATE');try{db.prepare('UPDATE documents SET metadata=? WHERE id=?').run(JSON.stringify(updated),doc.id);audit(user,'Document relu automatiquement : '+doc.filename);db.exec('COMMIT');}catch(e){db.exec('ROLLBACK');throw e;}
@@ -238,6 +249,7 @@ export const app=async(req,res)=>{
     const op=saving.then(async()=>{
      const current=JSON.parse(db.prepare('SELECT metadata FROM documents WHERE id=?').get(doc.id).metadata);
      if(current.status==='Validé')throw Error('Ce document a déjà été validé.');
+     if(current.claimId)throw Error('Justificatif d’une note salarié : il se valide dans Espace salariés.');
      if(p.revision!==state.revision||p.documentRevision!==current.revision){const e=Error('Données modifiées : actualisez avant de valider.');e.status=409;throw e;}
      if(!['Facture','PV','Autre'].includes(p.kind))throw Error('Type de document invalide.');
      const next=structuredClone(state);let targetId=null,targetType=null;
@@ -279,7 +291,7 @@ export const app=async(req,res)=>{
   if(/^\/vendor\/core\/[a-z0-9.\-]+$/.test(url.pathname))vendorFile='tesseract.js-core/'+url.pathname.split('/').at(-1);
   if(/^\/vendor\/pdf-(fonts|cmaps|wasm)\/[a-zA-Z0-9_.-]+$/.test(url.pathname)){const [,kind,name]=url.pathname.match(/^\/vendor\/pdf-(fonts|cmaps|wasm)\/([a-zA-Z0-9_.-]+)$/);vendorFile='pdfjs-dist/'+({fonts:'standard_fonts',cmaps:'cmaps',wasm:'wasm'})[kind]+'/'+name;}
   if(req.method==='GET'&&vendorFile){try{const bytes=await readFile(path.join(root,'node_modules',vendorFile));res.writeHead(200,{'Content-Type':vendorFile.endsWith('.js')||vendorFile.endsWith('.mjs')?'text/javascript':vendorFile.endsWith('.wasm')?'application/wasm':'application/octet-stream','Cache-Control':'public, max-age=86400','X-Content-Type-Options':'nosniff'});return res.end(bytes);}catch{return reply(res,404,{error:'Composant OCR/PDF absent : installer les dépendances avec npm ci.'});}}
-  const assets={'/pool.js':'pool.js','/pool.css':'pool.css','/refonte.css':'refonte.css','/charte.css':'charte.css','/':'index.html','/brand-logo.png':'brand-logo.png','/dpa-logo.png':'dpa-logo.png','/signature.css':'signature.css','/experience.js':'experience.js','/experience-data.js':'experience-data.js','/experience.css':'experience.css','/photos.js':'photos.js','/photos.css':'photos.css','/app.js':'app.js','/csv.js':'csv.js','/antai.js':'antai.js','/antai-ui.js':'antai-ui.js','/equipment-ui.js':'equipment-ui.js','/tco.js':'tco.js','/tco-ui.js':'tco-ui.js','/modules.js':'modules.js','/pro.js':'pro.js','/tax.js':'tax.js','/extraction.js':'extraction.js','/ocr.js':'ocr.js','/dpa.css':'dpa.css','/pro.css':'pro.css','/style.css':'style.css'};
+  const assets={'/espace':'salarie.html','/espace/':'salarie.html','/pool.js':'pool.js','/pool.css':'pool.css','/refonte.css':'refonte.css','/charte.css':'charte.css','/':'index.html','/brand-logo.png':'brand-logo.png','/dpa-logo.png':'dpa-logo.png','/signature.css':'signature.css','/experience.js':'experience.js','/experience-data.js':'experience-data.js','/experience.css':'experience.css','/photos.js':'photos.js','/photos.css':'photos.css','/app.js':'app.js','/csv.js':'csv.js','/antai.js':'antai.js','/antai-ui.js':'antai-ui.js','/equipment-ui.js':'equipment-ui.js','/tco.js':'tco.js','/tco-ui.js':'tco-ui.js','/modules.js':'modules.js','/pro.js':'pro.js','/tax.js':'tax.js','/extraction.js':'extraction.js','/ocr.js':'ocr.js','/dpa.css':'dpa.css','/pro.css':'pro.css','/style.css':'style.css'};
   // Fichiers du dossier public (racine uniquement) : un nouveau fichier de style ou une image est servi sans modifier cette liste.
   const assetName=assets[url.pathname]||(/^\/[a-z0-9-]+\.(js|css|png)$/.test(url.pathname)?url.pathname.slice(1):null);
   if(req.method==='GET'&&assetName){
