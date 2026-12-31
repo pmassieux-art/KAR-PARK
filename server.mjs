@@ -2,6 +2,7 @@ import http from 'node:http';
 import {createPoolService} from './pool-server.mjs';
 import {createAntaiService} from './antai-server.mjs';
 import {createEmployeeService} from './employee-server.mjs';
+import {searchMemos,memoFor,memoKeys,memoPdf,genericPdf} from './attestations.mjs';
 import {designee as antaiDesignee,designationDeadline,paymentSchedule,ANTAI_LINKS} from './public/antai.js';
 import {readFile, mkdir} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
@@ -140,13 +141,16 @@ export const app=async(req,res)=>{
    res.setHeader('Set-Cookie',`fleet_session=${token}; HttpOnly; SameSite=Strict; Path=/; Max-Age=28800${origin.startsWith('https:')?'; Secure':''}`);
    audit(found,'Connexion');return reply(res,200,{user:publicUser(found)});
   }
+  // K-assure échange ici, de serveur à serveur, le code reçu du conducteur.
+  if(req.method==='POST'&&url.pathname==='/api/kassure/exchange')return reply(res,200,employee.kassureExchange((await body(req,2000)).code));
+  if(req.method==='GET'&&url.pathname==='/api/me/kassure'&&!user){res.writeHead(303,{Location:'/espace','Cache-Control':'no-store'});return res.end();}
   if(url.pathname.startsWith('/api/')&&!user)return reply(res,401,{error:'Connectez-vous pour accéder à votre flotte.'});
   // Espace salarié (/api/me) et son administration (/api/employees) ; un compte « Salarié conducteur » n'accède qu'à son espace.
   const employeeRoute=url.pathname==='/api/me'||url.pathname.startsWith('/api/me/')||url.pathname==='/api/employees'||url.pathname.startsWith('/api/employees/');
   if(user?.role==='driver'&&url.pathname.startsWith('/api/')&&!employeeRoute&&!['/api/logout','/api/password'].includes(url.pathname))return reply(res,403,{error:'Votre compte donne accès à votre espace salarié uniquement.',redirect:'/espace'});
   if(employeeRoute){
    const p=req.method==='POST'?await body(req,4_600_000):null;
-   const run=async()=>{const out=await employee.handle({req,url,user,p,hashPassword,reply:(status,data)=>reply(res,status,data)});if(out?.file){const name=out.file.filename.replace(/[\r\n"\\/]/g,'_');res.writeHead(200,{'Content-Type':out.file.mime,'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Content-Disposition':`inline; filename*=UTF-8''${encodeURIComponent(name)}`,'Content-Security-Policy':"default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; sandbox"});res.end(out.file.bytes);}};
+   const run=async()=>{const out=await employee.handle({req,url,user,p,hashPassword,reply:(status,data)=>reply(res,status,data)});if(out?.redirect){res.writeHead(303,{Location:out.redirect,'Cache-Control':'no-store','Referrer-Policy':'no-referrer'});return res.end();}if(out?.file){const name=out.file.filename.replace(/[\r\n"\\/]/g,'_');res.writeHead(200,{'Content-Type':out.file.mime,'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Content-Disposition':`inline; filename*=UTF-8''${encodeURIComponent(name)}`,'Content-Security-Policy':"default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; sandbox"});res.end(out.file.bytes);}};
    if(req.method==='POST'){const op=saving.then(run);saving=op.catch(()=>{});return await op;}return await run();
   }
   if(url.pathname==='/api/pool'||url.pathname.startsWith('/api/pool/')){
@@ -211,6 +215,16 @@ export const app=async(req,res)=>{
    const identity=antaiDesignee(state,fine),missing=[...(fine.designationRequired==='Non'?[]:identity.missing||[])];
    if(fine.designationRequired!=='Non'&&fine.driverConfirmed!=='Oui')missing.push('Personne au volant à confirmer');
    return reply(res,200,{fine,vehicle:v,driver:d||null,rental:(state.rentals||[]).find(r=>r.id===fine.rentalId)||null,identity,missing,designationDeadline:designationDeadline(fine),schedule:paymentSchedule(fine),links:ANTAI_LINKS,transmitted:fine.channel==='Convention ANTAI (automatique)'&&['Envoi en cours','Dépôt effectué'].includes(fine.status),portal:ANTAI_LINKS.espace,message:'Dossier de désignation. Hors convention ANTAI activée, aucune transmission n’est effectuée par DRON Flotte : la saisie se fait sur l’Espace gestionnaire de flotte, puis la référence et le justificatif sont enregistrés ici.'});
+  }
+  // Attestations d'assurance des véhicules (mémos Filhet-Allard), réservées aux comptes de gestion ; le conducteur passe par /api/me.
+  if(req.method==='GET'&&(url.pathname==='/api/attestations'||url.pathname.startsWith('/api/attestations/'))){
+   if(url.pathname==='/api/attestations')return reply(res,200,searchMemos(state.vehicles,Object.fromEntries(['q','theme','link','offset'].map(k=>[k,(url.searchParams.get(k)||'').slice(0,100)]))));
+   if(url.pathname==='/api/attestations/keys')return reply(res,200,memoKeys());
+   const byVehicle=url.pathname.match(/^\/api\/attestations\/vehicle\/([^/]+)$/);
+   if(byVehicle){const v=state.vehicles.find(v=>v.id===decodeURIComponent(byVehicle[1]));return v?reply(res,200,memoFor(v.plate)):reply(res,404,{error:'Véhicule introuvable.'});}
+   const file=url.pathname.match(/^\/api\/attestations\/([a-z0-9-]+)\/pdf$/);if(!file)return reply(res,404,{error:'Introuvable.'});
+   const out=file[1]==='generique'?genericPdf():memoPdf(file[1]);
+   res.writeHead(200,{'Content-Type':'application/pdf','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Content-Disposition':`inline; filename="${out.filename}"`,'Content-Security-Policy':"default-src 'none'; sandbox"});return res.end(out.bytes);
   }
   if(url.pathname==='/api/documents'){
    if(req.method==='GET')return reply(res,200,db.prepare('SELECT id,filename,mime,metadata FROM documents ORDER BY rowid DESC').all().map(d=>({id:d.id,filename:d.filename,mime:d.mime,...JSON.parse(d.metadata)})));

@@ -1,7 +1,8 @@
 // Espace salarié KAR-PARK : chaque conducteur retrouve son véhicule, ses documents (carte grise, assurance),
 // saisit ses relevés kilométriques, dépose ses factures de charge (validées par un gestionnaire)
 // et déclare un sinistre dans K-assure via un lien pré-rempli.
-import {randomUUID,createHash} from 'node:crypto';
+import {randomUUID,randomBytes,createHash} from 'node:crypto';
+import {memoFor,memoFilename,memoPdf} from './attestations.mjs';
 
 export const DRIVER_DOC_CATEGORIES=['Carte grise','Attestation d’assurance','Carte carburant','Autre document'];
 export const CLAIM_CATEGORIES={Carburant:'Carburant',Recharge:'Recharge','Péage':'Péage',Parking:'Autre',Lavage:'Autre',Entretien:'Entretien',Autre:'Autre'};
@@ -11,14 +12,15 @@ const fail=(message,status=400)=>{const e=Error(message);e.status=status;throw e
 const text=(v,label,max=300,required=false)=>{if(v===undefined||v===null)v='';if(typeof v!=='string'||v.length>max)fail(label+' invalide.');v=v.trim();if(required&&!v)fail(label+' obligatoire.');return v;};
 const isDate=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&new Date(v).toISOString().slice(0,10)===v;
 const todayParis=()=>new Intl.DateTimeFormat('fr-CA',{timeZone:'Europe/Paris'}).format(new Date());
+const KASSURE_CODE_MS=2*60_000;
 const digest=b=>createHash('sha256').update(b).digest('hex');
 
-export function kassureLink(base,{vehicle,driver,insurance}){
+// Lien vers K-assure : le véhicule en clair, l'identité jamais (code à usage unique après le #, absent des journaux des serveurs).
+export function kassureLink(base,{vehicle,code=''}){
  let url;try{url=new URL(base||DEFAULT_KASSURE_URL);}catch{url=new URL(DEFAULT_KASSURE_URL);}
- const params={source:'kar-park',immatriculation:vehicle.plate,vehicule:[vehicle.brand,vehicle.model].filter(Boolean).join(' '),parc:vehicle.parkNumber||'',vin:vehicle.vin||'',agence:vehicle.site||'',
-  conducteur:driver?.name||'',email:driver?.email||'',telephone:driver?.phone||'',matricule:driver?.employeeId||'',assureur:insurance?.supplier||'',contrat:insurance?.reference||'',date:todayParis()};
- for(const [k,v] of Object.entries(params))if(v)url.searchParams.set(k,String(v));
- return url.toString();
+ url.searchParams.set('source','kar-park');url.searchParams.set('immatriculation',vehicle.plate);
+ const label=[vehicle.brand,vehicle.model].filter(Boolean).join(' ');if(label)url.searchParams.set('vehicule',label);
+ url.hash=code?'kp='+code:'';return url.toString();
 }
 
 export function createEmployeeService({db,getState,setState,validate,audit}){
@@ -51,22 +53,41 @@ export function createEmployeeService({db,getState,setState,validate,audit}){
  const myVehicles=(state,driverId)=>driverId?state.vehicles.filter(v=>v.driverId===driverId&&v.status!=='Archivé'):[];
 
  function space(user){
-  const state=getState(),driver=state.drivers.find(d=>d.id===user.driver_id)||null,docs=driverDocs().filter(d=>d.shared!==false),cfg=config();
+  const state=getState(),driver=state.drivers.find(d=>d.id===user.driver_id)||null,docs=driverDocs().filter(d=>d.shared!==false);
   const vehicles=myVehicles(state,driver?.id).map(v=>{
    const readings=(state.mileage||[]).filter(r=>r.vehicleId===v.id).sort((a,b)=>b.date.localeCompare(a.date));
-   const insurance=insuranceFor(state,v);
    const next=(state.maintenance||[]).filter(m=>m.vehicleId===v.id&&m.status!=='Terminé').sort((a,b)=>a.date.localeCompare(b.date))[0]||null;
+   const memo=memoFor(v.plate),insurance=insuranceFor(state,v)||(memo?{supplier:'SMA',reference:memo.contract,start:memo.from,end:'',title:'Flotte automobile'}:null); // attestation d'assurance trouvée par l'immatriculation, sans dépôt manuel
    return {id:v.id,plate:v.plate,brand:v.brand||'',model:v.model,site:v.site,energy:v.energy,status:v.status,km:v.km,vin:v.vin||'',firstRegistration:v.firstRegistration||'',year:v.year||'',co2:v.co2??'',fiscalCategory:v.fiscalCategory||'',category:v.category||'',parkNumber:v.parkNumber||'',controlDate:v.controlDate||'',contractEnd:v.contractEnd||'',
     readings:readings.slice(0,6).map(r=>({date:r.date,km:r.km,source:r.source})),
-    documents:docs.filter(d=>d.vehicleId===v.id||d.scope==='fleet').map(d=>({id:d.id,category:d.driverDoc,filename:d.filename,mime:d.mime,scope:d.scope||'vehicle',createdAt:d.createdAt})),
+    documents:docs.filter(d=>d.vehicleId===v.id||d.scope==='fleet').map(d=>({id:d.id,category:d.driverDoc,filename:d.filename,mime:d.mime,scope:d.scope||'vehicle',createdAt:d.createdAt})).concat(memo?[{id:'attestation-'+memo.id,category:'Attestation d’assurance',filename:memoFilename(memo),mime:'application/pdf',scope:'vehicle',createdAt:memo.issued}]:[]),
     insurance:insurance?{supplier:insurance.supplier,reference:insurance.reference,start:insurance.start,end:insurance.end,title:insurance.title}:null,
     nextMaintenance:next?{title:next.title,date:next.date,km:next.km??null}:null,
-    kassure:kassureLink(cfg.kassureUrl,{vehicle:v,driver,insurance})};
+    kassure:'/api/me/kassure?vehicleId='+encodeURIComponent(v.id)};
   });
   return {user:{id:user.id,name:user.name,email:user.email,role:user.role},driver:driver?{id:driver.id,name:driver.name,email:driver.email||'',phone:driver.phone||'',site:driver.site}:null,vehicles,
    claims:claims().filter(c=>c.userId===user.id).slice(0,50),categories:Object.keys(CLAIM_CATEGORIES),today:todayParis()};
  }
  function owns(user,vehicleId){const v=myVehicles(getState(),user.driver_id).find(v=>v.id===vehicleId);if(!v)fail('Ce véhicule ne vous est pas affecté.',403);return v;}
+
+ // Passage vers K-assure : code aléatoire valable 2 minutes et une seule fois, conservé sous forme d'empreinte dans la table sessions.
+ // Le préfixe « kassure: » empêche de l'utiliser comme session KAR-PARK.
+ function kassureTicket(user,vehicleId){
+  const v=owns(user,vehicleId),code=randomBytes(32).toString('hex');
+  db.prepare('DELETE FROM sessions WHERE expires<?').run(Date.now());
+  db.prepare('INSERT INTO sessions(token,user_id,expires) VALUES (?,?,?)').run('kassure:'+digest(code)+':'+v.id,user.id,Date.now()+KASSURE_CODE_MS);
+  audit(user,'Espace salarié · ouverture de K-assure pour '+v.plate);
+  return kassureLink(config().kassureUrl,{vehicle:v,code});
+ }
+ /** Appelé par le serveur K-assure : rend l'identité du conducteur et son véhicule, puis détruit le code. */
+ function kassureExchange(code){
+  const refuse=()=>fail('Lien K-assure expiré ou déjà utilisé.',410);
+  if(typeof code!=='string'||!/^[a-f0-9]{64}$/.test(code))refuse();
+  const row=db.prepare('SELECT token,user_id,expires FROM sessions WHERE token LIKE ?').get('kassure:'+digest(code)+':%');if(!row)refuse();
+  if(!db.prepare('DELETE FROM sessions WHERE token=?').run(row.token).changes||Number(row.expires)<Date.now())refuse();
+  const u=freshUser({id:row.user_id}),v=owns(u,row.token.split(':').slice(2).join(':')),driver=getState().drivers.find(d=>d.id===u.driver_id);
+  return {email:u.email,name:u.name,site:driver?.site||v.site||'',vehicle:{plate:v.plate,label:[v.brand,v.model].filter(Boolean).join(' '),parkNumber:v.parkNumber||'',site:v.site||''}};
+ }
 
  function admin(){
   const state=getState(),accounts=db.prepare('SELECT id,name,email,role,active,driver_id FROM users ORDER BY name').all();
@@ -83,6 +104,10 @@ export function createEmployeeService({db,getState,setState,validate,audit}){
   if(path==='/api/me'&&req.method==='GET')return reply(200,space(user));
   if(path.startsWith('/api/me/')&&!user.driver_id)fail('Votre compte n’est rattaché à aucune fiche conducteur. Contactez le gestionnaire de flotte.',403);
   const fileMatch=path.match(/^\/api\/me\/documents\/([a-z0-9-]+)$/);
+  if(fileMatch&&req.method==='GET'&&fileMatch[1].startsWith('attestation-')){
+   const key=fileMatch[1].slice('attestation-'.length);if(!myVehicles(getState(),user.driver_id).some(v=>memoFor(v.plate)?.id===key))fail('Document introuvable.',404);
+   const out=memoPdf(key);return {file:{mime:'application/pdf',filename:out.filename,bytes:out.bytes}};
+  }
   if(fileMatch&&req.method==='GET'){
    const doc=db.prepare('SELECT * FROM documents WHERE id=?').get(fileMatch[1]);if(!doc)fail('Document introuvable.',404);const m=JSON.parse(doc.metadata);
    const mine=myVehicles(getState(),user.driver_id).map(v=>v.id);
@@ -90,6 +115,7 @@ export function createEmployeeService({db,getState,setState,validate,audit}){
    if(!allowed)fail('Document introuvable.',404);
    return {file:{mime:doc.mime,filename:doc.filename,bytes:Buffer.from(doc.bytes)}};
   }
+  if(path==='/api/me/kassure'&&req.method==='GET')return {redirect:kassureTicket(user,url.searchParams.get('vehicleId'))};
   if(path==='/api/me/mileage'&&req.method==='POST'){
    const v=owns(user,p.vehicleId);if(!isDate(p.date)||p.date>todayParis())fail('Date du relevé invalide (pas de date future).');
    if(!Number.isInteger(p.km)||p.km<0||p.km>2_000_000)fail('Kilométrage invalide : nombre entier attendu.');
@@ -173,5 +199,5 @@ export function createEmployeeService({db,getState,setState,validate,audit}){
   }
   fail('Introuvable.',404);
  }
- return {handle};
+ return {handle,kassureExchange};
 }

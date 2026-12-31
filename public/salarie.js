@@ -83,7 +83,7 @@ function claimsView(v){
 }
 function toggleLiters(){const s=$('#claim-form select[name=category]');if(!s)return;const f=$('#liters-field');f.hidden=!['Carburant','Recharge'].includes(s.value);}
 function sinistreView(v){
- return `<section class="es-card"><span class="es-eyebrow alert">SINISTRE</span><h2>Déclarer un sinistre</h2><p>Accident, bris de glace, vol, vandalisme : la déclaration se fait dans <b>K-assure</b>, l’outil sinistres du groupe. Les informations ci-dessous y seront déjà renseignées.</p>
+ return `<section class="es-card"><span class="es-eyebrow alert">SINISTRE</span><h2>Déclarer un sinistre</h2><p>Accident, bris de glace, vol, vandalisme : la déclaration se fait dans <b>K-assure</b>, l’outil sinistres du groupe. Vous arrivez directement dans <b>votre espace K-assure</b>, avec ce véhicule déjà renseigné. Première visite ? Vous choisirez simplement un mot de passe.</p>
  <dl class="es-dl"><div><dt>Véhicule</dt><dd>${esc(v.plate)} · ${esc([v.brand,v.model].filter(Boolean).join(' '))}</dd></div><div><dt>Conducteur</dt><dd>${esc(data.driver.name)}</dd></div><div><dt>Agence</dt><dd>${esc(v.site||'—')}</dd></div><div><dt>Assurance</dt><dd>${v.insurance?esc(v.insurance.supplier)+(v.insurance.reference?' · n° '+esc(v.insurance.reference):''):'—'}</dd></div></dl>
  <a class="es-btn alert big" href="${esc(v.kassure)}" target="_blank" rel="noopener">Continuer vers K-assure ↗</a>
  <div class="es-steps"><h3>En cas d’accident</h3><ol><li>Mettez-vous en sécurité, appelez le <b>112</b> en cas de blessé.</li><li>Remplissez un <b>constat amiable</b> avec l’autre conducteur et prenez des photos.</li><li>Déclarez le sinistre dans K-assure sous <b>48 heures</b> (constat, photos, lieu, circonstances).</li></ol></div></section>`;

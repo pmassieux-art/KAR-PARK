@@ -11,10 +11,10 @@ const png=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42
 const pdf=n=>Buffer.from('%PDF-1.4\n% test '+n+'\n%%EOF');
 const today=new Intl.DateTimeFormat('fr-CA',{timeZone:'Europe/Paris'}).format(new Date());
 
-test('Lien K-assure pré-rempli',()=>{
- const u=new URL(kassureLink('https://k-assure.vercel.app/declaration',{vehicle:{plate:'AB-123-CD',brand:'Renault',model:'Kangoo',site:'Pantin',parkNumber:'P12'},driver:{name:'Jean Test',email:'j@t.fr'},insurance:{supplier:'Assureur X',reference:'C-9'}}));
- assert.equal(u.pathname,'/declaration');assert.equal(u.searchParams.get('immatriculation'),'AB-123-CD');assert.equal(u.searchParams.get('vehicule'),'Renault Kangoo');
- assert.equal(u.searchParams.get('conducteur'),'Jean Test');assert.equal(u.searchParams.get('contrat'),'C-9');assert.equal(u.searchParams.get('source'),'kar-park');
+test('Lien K-assure : véhicule seulement, aucune donnée personnelle, code après le #',()=>{
+ const u=new URL(kassureLink('https://k-assure.vercel.app/declaration',{vehicle:{plate:'AB-123-CD',brand:'Renault',model:'Kangoo'},code:'abc'}));
+ assert.equal(u.pathname,'/declaration');assert.deepEqual([...u.searchParams.keys()],['source','immatriculation','vehicule']);
+ assert.equal(u.searchParams.get('vehicule'),'Renault Kangoo');assert.equal(u.hash,'#kp=abc');
 });
 
 test('Espace salarié : comptes, documents, kilométrage, factures validées par le gestionnaire, cloisonnement',async()=>{
@@ -45,7 +45,19 @@ test('Espace salarié : comptes, documents, kilométrage, factures validées par
   let me=(await request('/api/me',undefined,alice)).data;
   assert.equal(me.driver.name,'Alice Martin');assert.deepEqual(me.vehicles.map(v=>v.plate),['AA-111-AA']);
   assert.equal(me.vehicles[0].insurance.reference,'POL-42');
-  assert.match(me.vehicles[0].kassure,/immatriculation=AA-111-AA/);assert.match(me.vehicles[0].kassure,/contrat=POL-42/);
+  // Passage vers K-assure : redirection avec un code à usage unique, réservé au véhicule du conducteur
+  const go=(route,cookie)=>fetch(base+route,{redirect:'manual',headers:cookie?{Cookie:cookie}:{}});
+  assert.equal(me.vehicles[0].kassure,'/api/me/kassure?vehicleId=v1');
+  const jump=await go(me.vehicles[0].kassure,alice);assert.equal(jump.status,303);const target=new URL(jump.headers.get('location'));
+  assert.equal(target.origin,'https://k-assure.vercel.app');assert.equal(target.searchParams.get('immatriculation'),'AA-111-AA');assert.doesNotMatch(target.href,/alice/i);
+  const code=target.hash.slice('#kp='.length);
+  for(const c of [code,'kassure:'+code])assert.equal((await request('/api/me',undefined,'fleet_session='+c)).status,401,'le code n’ouvre pas KAR-PARK');
+  const ex=await request('/api/kassure/exchange',{code});assert.equal(ex.status,200);
+  assert.deepEqual(ex.data,{email:'alice@example.test',name:'Alice Martin',site:'Pantin',vehicle:{plate:'AA-111-AA',label:'Renault Kangoo',parkNumber:'',site:'Pantin'}});
+  assert.equal((await request('/api/kassure/exchange',{code})).status,410,'une seule utilisation');
+  for(const c of ['',null,'%','a'.repeat(64)])assert.equal((await request('/api/kassure/exchange',{code:c})).status,410);
+  assert.equal((await go('/api/me/kassure?vehicleId=v2',alice)).status,403,'véhicule d’un autre');
+  assert.equal((await go('/api/me/kassure?vehicleId=v1')).headers.get('location'),'/espace');
 
   // Documents partagés par le gestionnaire
   let adm=(await request('/api/employees/documents',{category:'Carte grise',scope:'vehicle',vehicleId:'v1',file:{filename:'cg.pdf',mime:'application/pdf',base64:pdf('cg').toString('base64')}},admin));
@@ -90,7 +102,7 @@ test('Espace salarié : comptes, documents, kilométrage, factures validées par
   // Un lecteur consulte sans décider ; K-assure configurable par l'administrateur
   assert.equal((await request('/api/employees/config',{kassureUrl:'http://non-securise'},admin)).status,400);
   await request('/api/employees/config',{kassureUrl:'https://k-assure.vercel.app/declarer'},admin);
-  me=(await request('/api/me',undefined,alice)).data;assert.match(me.vehicles[0].kassure,/^https:\/\/k-assure\.vercel\.app\/declarer\?/);
+  assert.match((await go(me.vehicles[0].kassure,alice)).headers.get('location'),/^https:\/\/k-assure\.vercel\.app\/declarer\?/);
   // Bascule administrateur ↔ conducteur : l'administrateur rattache son compte à sa propre fiche
   assert.equal((await request('/api/me',undefined,admin)).data.driver,null);
   state=(await request('/api/state',undefined,admin)).data;state.drivers.push({id:'d3',name:'Admin Conducteur',site:'Pantin',email:'admin@example.test'});state.vehicles.push({id:'v3',plate:'CC-333-CC',model:'Megane',site:'Pantin',energy:'Hybride',km:100,status:'En service',driverId:'d3',controlDate:''});

@@ -202,3 +202,14 @@ Un original déjà archivé peut être traité avec **Lire le document**, puis *
 - `MIGRER-SUPABASE.cmd` : copie complète de la base locale vers Supabase (sauvegarde locale avant, saisie masquée de la chaîne de connexion, jamais enregistrée).
 - `PUBLIER-GITHUB.cmd` : envoie le code sur `github.com/pmassieux-art/kar-park`. `verifier-publication.mjs` bloque l'envoi si une base, une sauvegarde, un import ou un secret est présent.
 - Limites en ligne : requêtes de 4,5 Mo maximum (pièces jointes et photos plus lourdes à compresser), transmission ANTAI par dossier non persistante, première initialisation uniquement en local.
+
+## Attestations d'assurance des véhicules (31/12/2026)
+
+- 1 530 mémos Filhet-Allard (contrat flotte SMA), repris de K-assure v0.24 : `library/vehicules/index.json` et `memos.pack`, plus l'attestation générique 2027 des engins loués sans immatriculation.
+- Rattachement automatique par immatriculation : fiche véhicule, BVM & Remorque (bouton Assurance), espace salarié (Documents), écran « Attestations d'assurance » (toutes, avec ou sans fiche).
+- Nouvelle édition : recopier les deux fichiers de `library/vehicules` depuis K-assure, puis publier.
+
+## Passage vers K-assure (31/12/2026)
+
+- Le bouton « Continuer vers K-assure » passe par `/api/me/kassure` : code à usage unique (2 minutes), échangé par le serveur K-assure sur `/api/kassure/exchange`. Aucune donnée personnelle dans le lien, aucun secret à configurer.
+- K-assure ouvre l’espace du conducteur (même adresse e-mail) ou propose l’inscription.
